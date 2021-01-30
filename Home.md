@@ -1,5 +1,5 @@
 # Zach's Tech Journal
-## Course HOunral
+## Course Journal
 * [[NET150-S21]]
 
 ***
