@@ -6,15 +6,15 @@ Issues/Struggles: Packet Tracer was having small issues installing
 Lab Questions:
 * How do you deploy workstations and switches in Packet Tracer?
 
+The user should click either the "end devices" icon or the "switches" icon, then select what switch or workstation you want. Then click the white area to place it.
+
 *How do connect these devices with cables?
 
+The user should click the lightning bolt icon which represents the "connections". From there, you click the wire/connection type you want then click on a workstation/switch to start the connection. Finally you should just click on the end point of the connection.
 *How do you access the command-line terminal on a Packet Tracer PC?
+
+If you click on a workstation a menu will appear where one can select "desktop". From there there is icon that says command prompt. Clicking this will open command prompt.
 
 
 
 ***
-* ipconfig shows a system's connection status and its connections/connection info
-*ping attempts a connection with a given address and tells the user if the connection was successful and its info
-*tracert traces the route of the connection to a given address and gives the user info on the route.
-*nslookup is used to get the domain name or IP address of an address.
-* To access cmd prompt, I simply inputted "Windows+R" and typed "cmd" into the run box.
