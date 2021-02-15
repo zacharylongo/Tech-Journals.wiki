@@ -1,6 +1,6 @@
 Lab Summary: I look at ARP requests and replies in order to understand how they function.
 ***
-Commands: "Windows+R" then I typed "cmd"
+Commands: "Windows+R" then I typed "cmd", "ipconfig/all", "netsh interface ip delete arpcache", "Ping"
 ***
 Issues/Struggles: I was unable to see the replies on the last question of the assignment. Whether that is due to my own system or an error on my part I am unsure. I additionally struggled to get replies on the first portion of the assignment but was able to eventually get them out of trial and error.
 ***
