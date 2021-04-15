@@ -4,7 +4,7 @@ The goal of the lab was to create a computer on a set budget and reflect on user
 Commands: 
 N/A
 ***
-Issues during lab
+Issues during lab:
 No issues arose
 ***
 Lab Questions:
