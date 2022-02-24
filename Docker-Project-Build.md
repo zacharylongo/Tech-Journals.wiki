@@ -1,5 +1,4 @@
-Zachary Longo
-SEC-260
+
 Build Video
 
 STEPS OF OPERATION / BUILD VIDEO REPLACEMENT
@@ -22,5 +21,5 @@ Longo Tile location details:
 Information on Trial and Results
 Utilizing the steps above absolutely nothing went unexpectedly. The video originally was only about 3 minutes long and displayed the steps above. In the trial that was initially done for the video, I was currently not at Champlain, nor Burlington. This led to the below screenshot:
  
-(This screenshot was saved to drive)
+
 The tracker checks and displays where the tile is ranging from precise to wide-scope. I debated including a “Is Longo on Earth?” but I decided to keep the application professional.
