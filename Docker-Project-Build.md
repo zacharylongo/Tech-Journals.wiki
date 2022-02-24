@@ -19,7 +19,10 @@ Longo Tile location details:
 7.	Results are outputted in simple text format with each query taking up a single line.
 
 Information on Trial and Results
-Utilizing the steps above absolutely nothing went unexpectedly. The video originally was only about 3 minutes long and displayed the steps above. In the trial that was initially done for the video, I was currently not at Champlain, nor Burlington. This led to the below screenshot:
+Utilizing the steps above absolutely nothing went unexpectedly. The video originally was only about 3 minutes long and displayed the steps above. In the trial that was initially done for the video, I was currently not at Champlain, nor Burlington. 
+
+
+This led to the outcome: Longo is not at Champlain College, Longo is not in Burlington VT, Longo IS in Vermont, Longo IS in the United states
  
 
 The tracker checks and displays where the tile is ranging from precise to wide-scope. I debated including a “Is Longo on Earth?” but I decided to keep the application professional.
