@@ -12,10 +12,10 @@ STEPS OF OPERATION / BUILD VIDEO REPLACEMENT
 6.	(in the background) Longotracker then complies tile data and divides it as follows:
 
 Longo Tile location details:		
-Does location = Champlain college?	Yes = Longo IS at Champlain college	No = Longo is not at Champlain College
-Does location = Burlington VT?	Yes = Longo IS in Burlington VT	No = Longo is not in Burlington VT
-Does location =  Vermont?	Yes = Longo IS in Vermont	No = Longo is not in No Vermont
-Does location = United States?	Yes = Longo IS in United States	No = Longo is not in United States
+*Does location = Champlain college?	Yes = Longo IS at Champlain college	No = Longo is not at Champlain College
+*Does location = Burlington VT?	Yes = Longo IS in Burlington VT	No = Longo is not in Burlington VT
+*Does location =  Vermont?	Yes = Longo IS in Vermont	No = Longo is not in No Vermont
+*Does location = United States?	Yes = Longo IS in United States	No = Longo is not in United States
 
 7.	Results are outputted in simple text format with each query taking up a single line.
 
