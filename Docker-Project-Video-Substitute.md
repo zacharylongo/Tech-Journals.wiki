@@ -16,9 +16,11 @@ Longo Tile location details:
 * Does location =  Vermont?	Yes = Longo IS in Vermont	No = Longo is not in No Vermont
 * Does location = United States?	Yes = Longo IS in United States	No = Longo is not in United States
 
-7.	Results are outputted in simple text format with each query taking up a single line.
+	* Results are outputted in simple text format with each query taking up a single line.
 
-Information on Trial and Results
+**Information on Trial and Results**
+
+
 Utilizing the steps above absolutely nothing went unexpectedly. The video originally was only about 3 minutes long and displayed the steps above. In the trial that was initially done for the video, I was currently not at Champlain, nor Burlington. 
 
 
