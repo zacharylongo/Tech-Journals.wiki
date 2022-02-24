@@ -16,8 +16,9 @@ RANCHER PLUGINS/DOCKERHUB APPS
 CONFIGURATION CHANGES
 1. Use "docker config ls" to find Rancher and consequently its security config. Set the security value to 0 instead of 1. (this turns it off)
 
+NOTES ON INFRASTRUCUTRE REQUIREMENTS:
 
-
+ 
 As this project relies on existing infrastructure it may be impossible to replicate. 
 
 This project relies on pre-existing Kubernetes Multi-cluster management already being in place.
