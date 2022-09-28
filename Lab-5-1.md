@@ -8,8 +8,11 @@ Commands:
 * (config)ip routing ("turns on routing on multilayer switches")
 
 ***
-Lab Questions:
-N/A
+Lab 'struggles'
+
+* "switchport trunk encapsulation dotlq" Command did not actually change port to Trunk which caused issues.
+* Vlan 310 would not turn on, this was because we did not run "Copy Run Start"
+* No other major issues (2 mins or longer)
 
 
 
