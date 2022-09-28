@@ -1,8 +1,10 @@
-Lab Summary: Using Packet Tracer, we had to construct a 4 Vlan network with a total of 7 subnets with 2 routers and a multilayer switch.
+Lab Summary: As a class, three groups used 3 routers and two Kali Linux boots each to create a network. Two Vlans were utilized per group, with a third Vlan acting as a Vlan to connect the groups together.
 ***
 Commands: 
 * (config)interface range FastEthernet 0/x-y (allows multi-port configuration) 
 * (config-if-range)switchport access vlan x ( "defines the vlan for all ports in the range")
+* COPY RUN START (updates config)
+* show ip int br (Shows current connection and VLAN data)
 * (config)ip routing ("turns on routing on multilayer switches")
 
 ***
