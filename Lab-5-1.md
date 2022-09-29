@@ -1,4 +1,4 @@
-Lab Summary: As a class, three groups used 3 routers and two Kali Linux boots each to create a network. Two Vlans were utilized per group, with a third Vlan acting as a Vlan to connect the groups together.
+Lab Summary: As a class, three groups used 3 routers and two Kali Linux boots each to create a network. Two Vlans were utilized per group, with a third to connect the groups together. 
 ***
 Commands: 
 * (config)interface range FastEthernet 0/x-y (allows multi-port configuration) 
