@@ -14,6 +14,7 @@ Lab 'struggles'
 * Vlan 310 would not turn on, this was because we did not run "Copy Run Start"
 * No other major issues (2 mins or longer)
 
-
-
 ***
+Lab Questions/Response
+
+![](https://cdn.discordapp.com/attachments/750598074405093417/1025076527328657488/IMG_2385.jpg)
