@@ -10,6 +10,12 @@ R0:
 ***
 **Routing configuration:**
  * R1(config)#ip route 30.0.0.0 255.0.0.0 20.0.0.1
+* R0(config)#ip route 50.0.0.0 255.0.0.0 20.0.0.2
+
+** Static Nat on R1 **
+* First, we must define the "outside" and "inside" for the NAT interface
+![image](https://user-images.githubusercontent.com/71234688/196721834-68bf95f8-3a11-4779-9554-8a04230c55ab.png)
+
 
 ***
 Issues/Struggles: I had no issues.
