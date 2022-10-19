@@ -32,11 +32,11 @@ Puts terminal into config mode
 Keeps port open
 * Interface fastethernet 0/0
 interface is used to access the individual interface of each connection. In this example it was fastethernet 0/0
-*ip route 30.0.0.0 255.0.0.0 20.0.0.1
+* ip route 30.0.0.0 255.0.0.0 20.0.0.1
 Enables routing between two routers. Syntax is Switch Address + subnet mask + router address.
-*ip nat inside/outside
+* ip nat inside/outside
 Dictates what the Inside / Outside would be for a NAT interface
-*ip nat inside source static 10.0.0.2 50.0.1
+* ip nat inside source static 10.0.0.2 50.0.1
 Sets a static rule for desired NAT connection.
 
 
