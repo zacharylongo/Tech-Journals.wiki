@@ -19,10 +19,25 @@ R0:
 * Create a static rule (as the lab explains)
 ![image](https://user-images.githubusercontent.com/71234688/196722128-6be9b600-59bf-4cb6-9e74-96edebc57e6e.png)
 
-** Functionality Test **
+**Functionality Test**
 * Connect to 50.0.0.1 on the web browser on any of your desktops, the following should appear:
 
 ![image](https://user-images.githubusercontent.com/71234688/196722538-8517e8f0-5af4-483a-850b-6e30bf7fc5c3.png)
+
+**Relevant Commands**
+
+* config t  (Configure terminal in shorthand)
+Puts terminal into config mode
+* no shutdown
+Keeps port open
+* Interface fastethernet 0/0
+interface is used to access the individual interface of each connection. In this example it was fastethernet 0/0
+*ip route 30.0.0.0 255.0.0.0 20.0.0.1
+Enables routing between two routers. Syntax is Switch Address + subnet mask + router address.
+*ip nat inside/outside
+Dictates what the Inside / Outside would be for a NAT interface
+*ip nat inside source static 10.0.0.2 50.0.1
+Sets a static rule for desired NAT connection.
 
 
 
@@ -30,6 +45,4 @@ R0:
 Issues/Struggles: I had no issues.
 ***
 Lab Questions:
-*If you must support X equal-sized subnets, how many bits do you need in your subnet ID?
- ***
-*Up to 8 bits can be used as host addresses.
+N/A
