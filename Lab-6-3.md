@@ -1,6 +1,5 @@
 **Lab Summary / Goal:**
-![image](https://user-images.githubusercontent.com/71234688/196756597-f8fd4269-0d1c-4347-a1b8-f93b0b9d652a.png)
-
+![image](https://user-images.githubusercontent.com/71234688/196757387-de747793-66ef-4a9b-9bdb-741f8250e74b.png)
 **Topology**
 ![image](https://user-images.githubusercontent.com/71234688/196756685-2cbbc923-4629-412c-bf4d-9bc92ae0612e.png)
 
