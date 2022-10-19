@@ -8,7 +8,7 @@
 ![image](https://user-images.githubusercontent.com/71234688/196727255-0cbe04dc-ab1c-402b-bd20-4952c4354147.png)
 **Routing Configuration**
 * On R1, set the default route to the second router.
-![image](https://user-images.githubusercontent.com/71234688/196727597-93c5e9f7-9460-48ea-ae91-4347bd4131e6.png)
+*ip route 0.0.0.0 0.0.0.0 30.0.0.2
 
 
 
