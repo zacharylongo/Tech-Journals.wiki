@@ -24,7 +24,7 @@
 
 ***
 **Commands:**
-*  `R1(config)#ip nat pool test 30.0.0.120 30.0.0.120 netmask 255.0.0.0
+*  `R1(config)#ip nat pool test 30.0.0.120 30.0.0.120 netmask 255.0.0.0`
 >Creates Nat Pool
 *   `R1(config)#access-list 1 permit 192.168.0.0 0.0.0.255`
 >creates an access list outlining whom may use the IP pool
