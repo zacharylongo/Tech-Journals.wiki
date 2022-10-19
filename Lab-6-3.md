@@ -13,7 +13,7 @@
 
 * >FE 0/1 ip address 219.93.144.1 255.255.255.0
 
-* `ip nat outside`
+ `ip nat outside`
 
 **Configure PAT (Port Address Translation) on R1**
 
