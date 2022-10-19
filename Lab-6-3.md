@@ -1,6 +1,15 @@
 **Lab Summary / Goal:**
+![image](https://user-images.githubusercontent.com/71234688/196756597-f8fd4269-0d1c-4347-a1b8-f93b0b9d652a.png)
+
+**Topology**
+![image](https://user-images.githubusercontent.com/71234688/196756685-2cbbc923-4629-412c-bf4d-9bc92ae0612e.png)
 
 **Initial Config**
+* Identical commands to last lab when setting up routers:
+* >FE 0/0 `ip address 192.168.100.1 255.255.255.0`
+`ip nat inside`
+* >FE 0/1 ip address 219.93.144.1 255.255.255.0
+* `ip nat outside`
 
 **Configure PAT (Port Address Translation) on R1**
 
