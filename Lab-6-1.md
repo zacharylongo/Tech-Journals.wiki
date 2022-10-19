@@ -16,6 +16,15 @@ R0:
 * First, we must define the "outside" and "inside" for the NAT interface
 ![image](https://user-images.githubusercontent.com/71234688/196721834-68bf95f8-3a11-4779-9554-8a04230c55ab.png)
 
+* Create a static rule (as the lab explains)
+![image](https://user-images.githubusercontent.com/71234688/196722128-6be9b600-59bf-4cb6-9e74-96edebc57e6e.png)
+
+** Functionality Test **
+* Connect to 50.0.0.1 on the web browser on any of your desktops, the following should appear:
+
+![image](https://user-images.githubusercontent.com/71234688/196722538-8517e8f0-5af4-483a-850b-6e30bf7fc5c3.png)
+
+
 
 ***
 Issues/Struggles: I had no issues.
