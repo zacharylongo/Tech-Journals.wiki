@@ -1,8 +1,16 @@
-Lab Assignment:
+**Lab Assignment:**
 ![image](https://user-images.githubusercontent.com/71234688/196717809-90719318-526e-40be-898d-550ee0c1845a.png)
 
 ***
-Commands: N/A
+**Commands/Config **
+R1:
+![image](https://user-images.githubusercontent.com/71234688/196718144-edce0dd2-1fb3-45a1-9e9f-63bb55622474.png)
+R0:
+![image](https://user-images.githubusercontent.com/71234688/196718224-9dc686e2-de5f-47b4-9882-64122d7d35d8.png)
+***
+**Routing configuration:**
+ * R1(config)#ip route 30.0.0.0 255.0.0.0 20.0.0.1
+
 ***
 Issues/Struggles: I had no issues.
 ***
