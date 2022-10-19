@@ -33,7 +33,7 @@
 *   `R1(config#ip nat inside source list 1 pool test overload`
 > Says that access-list 1 (Local addresses / 192.168) are able to be translated to the PAT IP from the pool defined earlier when connections go from the "inside" to "outside"
 ***
-Issues/Struggles: I was unable to connect the switches to routers for a long while.
+Issues/Struggles: _No major issues_
 ***
 Lab Questions:
-N/A
+_N/A_
