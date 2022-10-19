@@ -1,9 +1,9 @@
-**Lab Summary / Goal:**
+# **Lab Summary / Goal:**
 ![image](https://user-images.githubusercontent.com/71234688/196757387-de747793-66ef-4a9b-9bdb-741f8250e74b.png)
-**Topology**
+# **Topology**
 ![image](https://user-images.githubusercontent.com/71234688/196756685-2cbbc923-4629-412c-bf4d-9bc92ae0612e.png)
 
-***Initial Config***
+# **Initial Config**
 * Identical commands to last lab when setting up routers:
 
 * >FE 0/0 `ip address 192.168.100.1 255.255.255.0`
@@ -14,10 +14,23 @@
 
  `ip nat outside`
 
-**Configure PAT (Port Address Translation) on R1**
 
+# Create Address Pool
+
+`CC-Border(config)#ip nat pool test 219.93.144.120 219.93.144.120 netmask 255.255.255.0`
+
+* Create access-list
+
+>`CC-Border(config)#access-list 1 permit 192.168.1.0 0.0.0.255`
+>`CC-Border(config)#access-list 1 permit 192.168.3.0 0.0.0.255`
+>`CC-Border(config)#access-list 1 permit 192.168.7.0 0.0.0.255`
+
+* Use assign pool and access rule commands from Lab 6-2
+
+>`CC-Border(config)#ip nat inside source list 1 pool test overload`
 
 **Final Test**
+
 
 
 ***
