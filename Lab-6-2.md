@@ -17,7 +17,9 @@
 * Assign access and pool rule to properly interface with NAT
 ![image](https://user-images.githubusercontent.com/71234688/196728778-b81024f5-0fe2-4b2e-98ad-4f56b21efc51.png)
 **Final Test**
-
+* Attempt to access 20.0.0.2 from the web browser.
+* Access the webpage on several devices on the log.
+* Use the command `sh ip nat translations` to show the NAT table.
 
 
 
