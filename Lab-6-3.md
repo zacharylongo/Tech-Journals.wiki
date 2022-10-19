@@ -3,7 +3,7 @@
 **Topology**
 ![image](https://user-images.githubusercontent.com/71234688/196756685-2cbbc923-4629-412c-bf4d-9bc92ae0612e.png)
 
-**Initial Config**
+***Initial Config***
 * Identical commands to last lab when setting up routers:
 
 * >FE 0/0 `ip address 192.168.100.1 255.255.255.0`
