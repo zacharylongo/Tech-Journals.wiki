@@ -22,9 +22,10 @@
 * Use the command `sh ip nat translations` to show the NAT table.
 
 
-
-***S
-Commands: N/A
+***
+**Commands:**
+ `R1(config)#ip nat pool test 30.0.0.120 30.0.0.120 netmask 255.0.0.0
+>Creates Nat Pool
 ***
 Issues/Struggles: I was unable to connect the switches to routers for a long while.
 ***
