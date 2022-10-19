@@ -11,7 +11,7 @@
 
 `ip nat inside`
 
-* >FE 0/1 ip address 219.93.144.1 255.255.255.0
+* >FE 0/1 `ip address 219.93.144.1 255.255.255.0`
 
  `ip nat outside`
 
