@@ -1,4 +1,6 @@
-Lab Summary: To calculate host/broadcast/subnet addresses
+Lab Assignment:
+![image](https://user-images.githubusercontent.com/71234688/196717809-90719318-526e-40be-898d-550ee0c1845a.png)
+
 ***
 Commands: N/A
 ***
