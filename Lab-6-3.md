@@ -6,9 +6,13 @@
 
 **Initial Config**
 * Identical commands to last lab when setting up routers:
+
 * >FE 0/0 `ip address 192.168.100.1 255.255.255.0`
+
 `ip nat inside`
+
 * >FE 0/1 ip address 219.93.144.1 255.255.255.0
+
 * `ip nat outside`
 
 **Configure PAT (Port Address Translation) on R1**
