@@ -8,7 +8,15 @@
 ![image](https://user-images.githubusercontent.com/71234688/196727255-0cbe04dc-ab1c-402b-bd20-4952c4354147.png)
 **Routing Configuration**
 * On R1, set the default route to the second router.
-*ip route 0.0.0.0 0.0.0.0 30.0.0.2
+* ip route 0.0.0.0 0.0.0.0 30.0.0.2
+**Configure PAT (Port Address Translation) on R1**
+
+* Define Inside / Outside interfaces using the ip nat inside/outside commands from Lab 6-1
+* Create a test Address Pool
+![image](https://user-images.githubusercontent.com/71234688/196728559-fe8c81de-e7ca-4463-a19f-36dc42f64564.png)
+* Assign access and pool rule to properly interface with NAT
+![image](https://user-images.githubusercontent.com/71234688/196728778-b81024f5-0fe2-4b2e-98ad-4f56b21efc51.png)
+**Final Test**
 
 
 
