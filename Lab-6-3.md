@@ -31,11 +31,12 @@
 
 # Config NAT so BT server can access Ireland
 
-* 'CC-Border(config)#ip route 192.168.7.0 255.255.255.0 219.93.144.2'
-* 'CC-Border(config)#ip nat inside source static 192.168.7.11 219.93.144.120'
+* `CC-Border(config)#ip route 192.168.7.0 255.255.255.0 219.93.144.2`
+* `CC-Border(config)#ip nat inside source static 192.168.7.11 219.93.144.120`
 
 **Final Test**
 
+![image](https://user-images.githubusercontent.com/71234688/197078152-83c22229-acd8-4350-b14f-cb007d7c3f94.png)
 
 
 ***
