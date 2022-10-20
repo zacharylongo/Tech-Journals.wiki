@@ -29,6 +29,11 @@
 
 >`CC-Border(config)#ip nat inside source list 1 pool test overload`
 
+# Config NAT so BT server can access Ireland
+
+* 'CC-Border(config)#ip route 192.168.7.0 255.255.255.0 219.93.144.2'
+* 'CC-Border(config)#ip nat inside source static 192.168.7.11 219.93.144.120'
+
 **Final Test**
 
 
