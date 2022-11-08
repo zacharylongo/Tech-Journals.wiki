@@ -19,40 +19,31 @@ Goal: As a class, we built a network according to the topology diagram provided 
 * `Linux (Kali linux) box: 10.17.40.2/24`
 
 
-# Create Address Pool
+# OSPF Configuration
 
-`CC-Border(config)#ip nat pool test 219.93.144.120 219.93.144.120 netmask 255.255.255.0`
+* Enable OSPF (Check OSPF lab if stuck)
 
-* Create access-list
+* Configure areas and set appropriate call addresses
 
->`CC-Border(config)#access-list 1 permit 192.168.1.0 0.0.0.255`
->`CC-Border(config)#access-list 1 permit 192.168.3.0 0.0.0.255`
->`CC-Border(config)#access-list 1 permit 192.168.7.0 0.0.0.255`
+# Kali Configuration
 
-* Use assign pool and access rule commands from Lab 6-2
+* Using NMTUI set Ip address
 
->`CC-Border(config)#ip nat inside source list 1 pool test overload`
+* Wire into router
 
-# Config NAT so BT server can access Ireland
+* Use test pings to verify gateway and computer connections
 
-* `CC-Border(config)#ip route 192.168.7.0 255.255.255.0 219.93.144.2`
-* `CC-Border(config)#ip nat inside source static 192.168.7.11 219.93.144.120`
-
-**Final Test**
-
-![image](https://user-images.githubusercontent.com/71234688/197078152-83c22229-acd8-4350-b14f-cb007d7c3f94.png)
+# Show IP route
+![image](https://user-images.githubusercontent.com/71234688/200632981-ef6f1380-6c1f-4283-8d66-fa256971198d.png)
 
 
 ***
 **Commands:**
-*  `R1(config)#ip nat pool test 30.0.0.120 30.0.0.120 netmask 255.0.0.0`
->Creates Nat Pool
-*   `R1(config)#access-list 1 permit 192.168.0.0 0.0.0.255`
->creates an access list outlining whom may use the IP pool
-*  `sh ip nat translations`
->shows the NAT table
-*   `R1(config#ip nat inside source list 1 pool test overload`
-> Says that access-list 1 (Local addresses / 192.168) are able to be translated to the PAT IP from the pool defined earlier when connections go from the "inside" to "outside"
+*  `network (x.x.x.x - ip address) (x.x.x.x - wildcard mask) area 0`
+> specifies addresses and areas for OSPF
+*   `router ospf 1`
+> Enables OSPF routing
+
 ***
 Issues/Struggles: _No major issues_
 ***
