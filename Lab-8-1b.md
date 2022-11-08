@@ -11,8 +11,11 @@ Goal: As a class, we built a network according to the topology diagram provided 
 
 # **Initial Config**
 * Set appropriate Hostname and IP Addresses
+
 *` West to Datacenter: 10.17.1.34.30 (2 hosts router to router) `
+
 *` West to WestSwitch 10.17.40.2./24`
+
 * `Linux (Kali linux) box: 10.17.40.2/24`
 
 
