@@ -1,2 +1,2 @@
 # Lab 3-3 Important Notes
-## d
+**Creating pools for a DHCP server in PT:**
