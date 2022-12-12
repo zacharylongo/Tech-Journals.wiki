@@ -7,3 +7,8 @@ To access a Cisco Switch's console, there are several requirements:
 
 
 ***
+Once booted, you should be able to plug the serial cable into the switch and PC. After this, boot your desired terminal emulator.
+* Set connection type to Serial
+* Set the COM port to the correct port according to your device manager
+
+**To clear a config**
