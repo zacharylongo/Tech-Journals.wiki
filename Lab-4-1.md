@@ -15,4 +15,4 @@ Once booted, you should be able to plug the serial cable into the switch and PC.
 * Elevate to privileged EXEC mode
 * Type: write erase
 * Do not save any prior configuration
-* After the command successfully runs, type **reload**
+* After the command successfully runs, type ****reload****
