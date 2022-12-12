@@ -13,6 +13,6 @@ Once booted, you should be able to plug the serial cable into the switch and PC.
 
 **To clear a config...**
 * Elevate to privileged EXEC mode
-* Type: write erase
+* Type: write **erase**
 * Do not save any prior configuration
 * After the command successfully runs, type ****reload****
