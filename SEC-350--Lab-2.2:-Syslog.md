@@ -1,6 +1,6 @@
 <html>
 <head>
-<title>Tech Journal: Updating VyOS Password, SSH Key-based Authentication, and Rsyslog Configuration</title>
+***Tech Journal: Updating VyOS Password, SSH Key-based Authentication, and Rsyslog Configuration***
 </head>
 <body>
 <h1>Updating VyOS Password</h1>
