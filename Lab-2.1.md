@@ -17,5 +17,3 @@
   <h2>Setting and Standardizing Time Settings on macOS</h2>
   <p>On macOS, the time settings can be adjusted from the System Preferences. To access the System Preferences, click the Apple menu, and then click "System Preferences." From there, select "Date & Time."</p>
   <p>In the Date & Time window, you can adjust the date, time, and timezone. To set the timezone, click the "Time Zone" tab and select your preferred timezone from a list of available timezones. Make sure to select the correct timezone, as it will affect the display of the date and time on your computer.</p>
-
-  <p>By following these steps, you should be able to set and standardize the time settings and timezones on your computer, ensuring accurate timekeeping for your systems, applications, and services.</p>
