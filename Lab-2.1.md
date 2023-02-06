@@ -1,12 +1,5 @@
-<!DOCTYPE html>
-<html>
-<head>
-  <title>Tech Journal: Time Settings and Standardizing Timezones</title>
-</head>
-<body>
-  <h1>Time Settings and Standardizing Timezones</h1>
 
-  <p>In today's world, accurate timekeeping is critical for many systems, applications, and services. Inconsistent time settings and timezones can lead to errors and miscommunication, especially in a distributed network. This tech journal will provide a comprehensive guide on how to set and standardize time settings and timezones on different operating systems.</p>
+  <h1>Time Settings and Standardizing Timezones</h1>
 
   <h2>Setting and Standardizing Time Settings on Windows</h2>
   <p>On Windows, the time settings can be adjusted from the Control Panel. To access the Control Panel, click the Start menu, and then click "Control Panel." From there, select "Date and Time."</p>
