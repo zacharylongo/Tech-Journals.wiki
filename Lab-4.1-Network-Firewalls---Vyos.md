@@ -6,24 +6,26 @@
 	
  Enter configuration mode
 	
-`<p>configure</p>`
+configure
 	
-<p># Create a new zone</p>
+# Create a new zone
 	
-`<p>set firewall zone name ZONE-NAME</p>`
+`set firewall zone name ZONE-NAME`
 	
-<p># Add interfaces to the zone</p>
+# Add interfaces to the zone
 	
-`<p>set interfaces ethernet eth0 firewall in ZONE-NAME</p>`
-	`<p>set interfaces ethernet eth1 firewall in ZONE-NAME</p>`
+set interfaces ethernet eth0 firewall in ZONE-NAME
+	set interfaces ethernet eth1 firewall in ZONE-NAME
 	
-<p># Set the default policy for the zone</p>
+# Set the default policy for the zone
 	
-`<p>set firewall name ZONE-NAME default-action allow</p>`
+`set firewall name ZONE-NAME default-action allow`
 	
-<p># Commit the changes</p>
+# Commit/Save the changes
 	
-`<p>commit</p>`
+`commit` 
+
+`save`
 
 </div>
 <p class="note">Note: Replace ZONE-NAME with the name you want to give the firewall zone, and eth0 and eth1 with the network interfaces you want to add to the zone.</p>
@@ -33,29 +35,29 @@
 <div class="code">
 	<p># Enter configuration mode</p>
 	
-`<p>configure</p>`
+`configure`
 
 	
-<p># Create a new firewall rule</p>
+# Create a new firewall rule
 
 	
-`<p>set firewall name RULE-NAME rule 10</p>`
+`set firewall name RULE-NAME rule 10`
 
-	<p># Set the action (allow or deny)</p>
+	# Set the action (allow or deny)
 	
-`<p>set action allow</p>`
+`set action allow<`
 	
-<p># Set the source and destination addresses and ports</p>
+# Set the source and destination addresses and ports
 	
-`<p>set source address 192.168.0.0/24</p>`
+`set source address 192.168.0.0/24`
 	
-`<p>set destination address 10.0.0.0/24</p>`
+`set destination address 10.0.0.0/24
 	
-`<p>set destination port 80</p>`
+`set destination port 80`
 	
-<p># Set the protocol</p>
+# Set the protocol
 	
-`<p>set protocol tcp</p>`
+`set protocol tcp`
 
 	
 <p># Commit the changes</p>
