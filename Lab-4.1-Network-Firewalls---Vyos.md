@@ -4,7 +4,7 @@
 <p>In VyOS, you can create firewall zones to group network interfaces and apply policies to them. Here's how to create a firewall zone:</p>
 <div class="code">
 	`# Enter configuration mode`
-	`<p>configure</p>`
+	``<p>configure</p>``
 	<p># Create a new zone</p>
 	`<p>set firewall zone name ZONE-NAME</p>`
 	<p># Add interfaces to the zone</p>
