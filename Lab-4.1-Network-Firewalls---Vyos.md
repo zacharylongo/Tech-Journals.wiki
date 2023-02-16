@@ -47,7 +47,7 @@ set interfaces ethernet eth0 firewall in ZONE-NAME
 	
 `set firewall name FIREWALL-NAME rule x action accept`
 
-# established enable
+# Establish/Enable
 
 `set firewall name FIREWALL-NAME rule x state established enable`
 	
