@@ -45,13 +45,17 @@ set interfaces ethernet eth0 firewall in ZONE-NAME
 
 	# Set the action (allow or deny)
 	
-`set action allow<`
+`set firewall name FIREWALL-NAME rule x action accept`
+
+# established enable
+
+`set firewall name FIREWALL-NAME rule x state established enable`
 	
 # Set the source and destination addresses and ports
 	
 `set source address 192.168.0.0/24`
 	
-`set destination address 10.0.0.0/24
+`set destination address 10.0.0.0/24`
 	
 `set destination port 80`
 	
