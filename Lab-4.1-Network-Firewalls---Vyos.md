@@ -1,5 +1,5 @@
 
-	<h1>VyOS Firewall Zones and Rules</h1>
+	<h1>VyOS Firewall Zones and Rules<h1>
 <h2>Firewall Zones Creation</h2>
 <p>In VyOS, you can create firewall zones to group network interfaces and apply policies to them. Here's how to create a firewall zone:</p>
 <div class="code">
