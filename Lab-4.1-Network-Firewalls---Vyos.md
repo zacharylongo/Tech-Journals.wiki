@@ -63,4 +63,6 @@
 
 `<p>commit</p>`
 </div>
-<p class="note">Note: Replace RULE-NAME with the name you want to give
+
+# Notes
+* Make sure to make firewalls go both ways....
