@@ -1,43 +1,5 @@
-<!DOCTYPE html>
-<html>
-<head>
-	<title>VyOS Firewall Zones and Rules</title>
-	<style>
-		body {
-			font-family: Arial, sans-serif;
-			background-color: #f2f2f2;
-		}
-		h1 {
-			text-align: center;
-			color: #1a1a1a;
-		}
-		h2 {
-			color: #666666;
-		}
-		p {
-			color: #333333;
-			font-size: 16px;
-			line-height: 1.5;
-			margin-bottom: 16px;
-		}
-		.code {
-			font-family: Consolas, monospace;
-			background-color: #f9f9f9;
-			padding: 16px;
-			margin-bottom: 16px;
-			border: 1px solid #cccccc;
-		}
-		.note {
-			color: #999999;
-			font-size: 14px;
-			margin-bottom: 16px;
-		}
-	</style>
-</head>
-<body>
+
 	<h1>VyOS Firewall Zones and Rules</h1>
-less
-Copy code
 <h2>Firewall Zones Creation</h2>
 <p>In VyOS, you can create firewall zones to group network interfaces and apply policies to them. Here's how to create a firewall zone:</p>
 <div class="code">
