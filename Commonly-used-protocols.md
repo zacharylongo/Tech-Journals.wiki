@@ -1,5 +1,4 @@
 
-This tech journal provides information on 20 common packet types, including their utilization, technologies that utilize them, data they hold, layers they operate at, and creation year, as well as their purpose and functions.
 
 # Common Packet Types
 
