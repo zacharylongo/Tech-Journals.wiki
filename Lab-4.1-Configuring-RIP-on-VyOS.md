@@ -26,6 +26,3 @@ To verify that RIP routing is working correctly on VyOS, you can use the followi
 - `show ip rip status`: Displays the current status of the RIP process, including the RIP version, network interfaces, and received and sent updates.
 - `show ip rip database`: Displays the contents of the RIP routing database, including the learned routes and their metrics.
 
-## Conclusion
-
-By following the steps in this tech journal, you should now have a basic understanding of how to configure RIP routing on VyOS. Remember to test and verify your configuration before deploying it in a production environment.
