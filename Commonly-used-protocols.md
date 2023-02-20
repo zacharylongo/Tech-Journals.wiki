@@ -112,32 +112,30 @@ Purpose and Functions: ICMP is a network layer protocol that is used to send err
 **Purpose and Functions:** IGMP is a network layer protocol that is used to manage membership in IP multicast groups. It allows hosts to inform routers that they want to receive traffic for a particular multicast group. Routers use IGMP to build multicast distribution trees and forward multicast traffic to only those hosts that have explicitly requested it.
 <html>
 <body>
-<!--StartFragment-->
+# Common Packet Types
 
+This document provides an overview of 20 common packet types, including their utilization, what technology utilizes them, what data they hold, what layer they operate at, and what year they were created.
 
-
-
-ARP | Address Resolution Protocol (ARP) is used to map a network address to a physical address such as a MAC address. | Ethernet | Sender and target IP and MAC addresses | Data Link | 1982
-ICMP | Internet Control Message Protocol (ICMP) is used for error reporting and diagnostics. | IP | Error and control messages | Network | 1981
-DHCP | Dynamic Host Configuration Protocol (DHCP) is used to dynamically assign IP addresses and other network configuration parameters to devices. | Ethernet | IP addresses, subnet masks, default gateways, DNS server addresses | Application | 1993
-DNS | Domain Name System (DNS) is used to translate domain names to IP addresses. | Application | Domain names and their associated IP addresses | Application | 1983
-HTTPS | Hypertext Transfer Protocol Secure (HTTPS) is used for secure communication over the internet. | TCP | HTTP messages encrypted with SSL or TLS | Application | 1994
-FTP | File Transfer Protocol (FTP) is used to transfer files over a network. | TCP | Files, directory listings, and commands | Application | 1971
-Telnet | Telnet is used for remote terminal access to a device. | TCP | Text-based commands and responses | Application | 1969
-SNMP | Simple Network Management Protocol (SNMP) is used to manage and monitor network devices. | UDP | Management information and commands | Application | 1988
-IGMP | Internet Group Management Protocol (IGMP) is used for multicasting in a network. | IP | Membership reports and queries | Network | 1989
-STP | Spanning Tree Protocol (STP) is used to prevent network loops in a switched network. | Ethernet | Configuration and topology information | Data Link | 1985
-OSPF | Open Shortest Path First (OSPF) is a routing protocol used in IP networks. | IP | Routing information, including metrics and destinations | Network | 1989
-BGP | Border Gateway Protocol (BGP) is a routing protocol used for exchanging routing information between gateway hosts in a network of autonomous systems. | IP | Routing information and policy rules | Network | 1989
-PPP | Point-to-Point Protocol (PPP) is used to establish a direct connection between two nodes on a network. | Serial | Control messages and data | Data Link | 1994
-MPLS | Multiprotocol Label Switching (MPLS) is used to forward network packets based on labels instead of network addresses. | IP | Labels and forwarding information | Network | 1998
-RADIUS | Remote Authentication Dial-In User Service (RADIUS) is used for centralized authentication, authorization, and accounting for network access. | Ethernet | User credentials and accounting data | Application | 1991
-IPSec | Internet Protocol Security (IPSec) is used to encrypt and authenticate IP packets. | IP | Security parameters, including encryption and authentication algorithms | Network | 1995
-NTP | Network Time Protocol (NTP) is used for clock synchronization between network devices. | UDP | Time synchronization information | Application | 1985
-GRE | Generic Routing Encapsulation (GRE) is used to encapsulate one protocol inside another protocol. | IP | Payload data and protocol information | Network | 1994
-VLAN | **Virtual Local Area Network (V |   |   |  
-
-<br class="Apple-interchange-newline"><!--EndFragment-->
-</body>
-</html>
+| Packet Type | Utilization | Technology | Data | Layer | Year Created |
+| ----------- | ----------- | ---------- | ---- | ----- | ------------ |
+| ARP         | Address Resolution Protocol | Ethernet, Wi-Fi | Maps a network address (such as an IP address) to a physical address (such as a MAC address) | Layer 2 | 1982 |
+| DNS         | Domain Name System | Internet | Resolves domain names to IP addresses | Layer 7 | 1983 |
+| ICMP        | Internet Control Message Protocol | Internet | Reports errors and operational information about network conditions | Layer 3 | 1981 |
+| IGMP        | Internet Group Management Protocol | Multicast networks | Used to manage multicast group membership | Layer 3 | 1989 |
+| IPSec       | Internet Protocol Security | Internet | Provides secure communication between hosts by encrypting and authenticating IP packets | Layer 3 | 1995 |
+| DHCP        | Dynamic Host Configuration Protocol | Ethernet, Wi-Fi | Dynamically assigns IP addresses and other network configuration parameters to network devices | Layer 7 | 1993 |
+| BGP         | Border Gateway Protocol | Internet | Used to exchange routing information between different networks | Layer 4 | 1989 |
+| RIP         | Routing Information Protocol | Local area networks | Used to distribute routing information within a single autonomous system | Layer 3 | 1988 |
+| OSPF        | Open Shortest Path First | Internet | Used to find the best path for data to travel in a network with multiple routers | Layer 3 | 1989 |
+| SSL/TLS     | Secure Sockets Layer/Transport Layer Security | Internet | Provides secure communication over the internet by encrypting and authenticating data sent between hosts | Layer 5 | 1995 |
+| SMTP        | Simple Mail Transfer Protocol | Internet | Used to send email messages between servers | Layer 7 | 1982 |
+| POP3        | Post Office Protocol version 3 | Internet | Used to retrieve email from a mail server | Layer 7 | 1984 |
+| IMAP        | Internet Message Access Protocol | Internet | Used to retrieve email from a mail server and keep it synchronized across multiple devices | Layer 7 | 1986 |
+| HTTP        | Hypertext Transfer Protocol | Internet | Used to transfer data between servers and clients on the World Wide Web | Layer 7 | 1991 |
+| HTTPS       | Hypertext Transfer Protocol Secure | Internet | Used to transfer data securely between servers and clients on the World Wide Web | Layer 7 | 1994 |
+| FTP         | File Transfer Protocol | Internet | Used to transfer files between servers and clients on the Internet | Layer 7 | 1971 |
+| TFTP        | Trivial File Transfer Protocol | Internet | A simplified version of FTP that is often used for booting diskless workstations and routers | Layer 7 | 1981 |
+| SIP         | Session Initiation Protocol | Internet | Used for establishing, maintaining, and terminating multimedia sessions including voice and video calls | Layer 5 | 1999 |
+| SNMP        | Simple Network Management Protocol | Internet | Used to manage and monitor network devices | Layer 7 | 1988 |
+| DHCPv6      | Dynamic Host Configuration Protocol version 6 | Ethernet, Wi-Fi | Dynamically assigns IPv6 addresses and other network configuration parameters to network devices | Layer 7 | 2003 |
 
