@@ -110,5 +110,34 @@ Purpose and Functions: ICMP is a network layer protocol that is used to send err
 **Year Created:** 1989
 
 **Purpose and Functions:** IGMP is a network layer protocol that is used to manage membership in IP multicast groups. It allows hosts to inform routers that they want to receive traffic for a particular multicast group. Routers use IGMP to build multicast distribution trees and forward multicast traffic to only those hosts that have explicitly requested it.
+<html>
+<body>
+<!--StartFragment-->
 
+
+
+
+ARP | Address Resolution Protocol (ARP) is used to map a network address to a physical address such as a MAC address. | Ethernet | Sender and target IP and MAC addresses | Data Link | 1982
+ICMP | Internet Control Message Protocol (ICMP) is used for error reporting and diagnostics. | IP | Error and control messages | Network | 1981
+DHCP | Dynamic Host Configuration Protocol (DHCP) is used to dynamically assign IP addresses and other network configuration parameters to devices. | Ethernet | IP addresses, subnet masks, default gateways, DNS server addresses | Application | 1993
+DNS | Domain Name System (DNS) is used to translate domain names to IP addresses. | Application | Domain names and their associated IP addresses | Application | 1983
+HTTPS | Hypertext Transfer Protocol Secure (HTTPS) is used for secure communication over the internet. | TCP | HTTP messages encrypted with SSL or TLS | Application | 1994
+FTP | File Transfer Protocol (FTP) is used to transfer files over a network. | TCP | Files, directory listings, and commands | Application | 1971
+Telnet | Telnet is used for remote terminal access to a device. | TCP | Text-based commands and responses | Application | 1969
+SNMP | Simple Network Management Protocol (SNMP) is used to manage and monitor network devices. | UDP | Management information and commands | Application | 1988
+IGMP | Internet Group Management Protocol (IGMP) is used for multicasting in a network. | IP | Membership reports and queries | Network | 1989
+STP | Spanning Tree Protocol (STP) is used to prevent network loops in a switched network. | Ethernet | Configuration and topology information | Data Link | 1985
+OSPF | Open Shortest Path First (OSPF) is a routing protocol used in IP networks. | IP | Routing information, including metrics and destinations | Network | 1989
+BGP | Border Gateway Protocol (BGP) is a routing protocol used for exchanging routing information between gateway hosts in a network of autonomous systems. | IP | Routing information and policy rules | Network | 1989
+PPP | Point-to-Point Protocol (PPP) is used to establish a direct connection between two nodes on a network. | Serial | Control messages and data | Data Link | 1994
+MPLS | Multiprotocol Label Switching (MPLS) is used to forward network packets based on labels instead of network addresses. | IP | Labels and forwarding information | Network | 1998
+RADIUS | Remote Authentication Dial-In User Service (RADIUS) is used for centralized authentication, authorization, and accounting for network access. | Ethernet | User credentials and accounting data | Application | 1991
+IPSec | Internet Protocol Security (IPSec) is used to encrypt and authenticate IP packets. | IP | Security parameters, including encryption and authentication algorithms | Network | 1995
+NTP | Network Time Protocol (NTP) is used for clock synchronization between network devices. | UDP | Time synchronization information | Application | 1985
+GRE | Generic Routing Encapsulation (GRE) is used to encapsulate one protocol inside another protocol. | IP | Payload data and protocol information | Network | 1994
+VLAN | **Virtual Local Area Network (V |   |   |  
+
+<br class="Apple-interchange-newline"><!--EndFragment-->
+</body>
+</html>
 
