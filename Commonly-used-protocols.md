@@ -72,8 +72,7 @@ This tech journal provides information on 20 common packet types, including thei
 
 **Purpose and Functions:** UDP is a transport layer protocol that provides fast, connectionless data transfer between applications. Unlike TCP, UDP does not provide reliability, flow control, or error detection and correction mechanisms. However, it is often used in applications that require low latency and high-speed data transfer, such as online gaming and streaming media.
 
-## 6. ARP
-
+##6. ARP##
 **Utilization:** Local area networks (LANs)
 
 **Technology:** Address Resolution Protocol (ARP)
@@ -81,4 +80,35 @@ This tech journal provides information on 20 common packet types, including thei
 **Data:** Data link layer headers and data payloads
 
 **Layer:** Layer 2 (Data Link)
+
+**Year Created:** 1982
+
+Purpose and Functions: ARP is a data link layer protocol that is used to resolve IP addresses to MAC addresses on a local network segment. When a device wants to communicate with another device on the same network, it uses ARP to determine the MAC address of the destination device. ARP caches the mappings between IP addresses and MAC addresses to reduce the number of ARP requests that need to be sent.
+
+## 7. ICMP
+**Utilization:** Network communication
+
+**Technology:** Internet Control Message Protocol (ICMP)
+
+**Data:** ICMP headers and data payloads
+
+**Layer:** Layer 3 (Network)
+
+**Year Created:** 1981
+
+Purpose and Functions: ICMP is a network layer protocol that is used to send error messages and operational information about network conditions. It is typically used by network devices such as routers to communicate with each other about the status of the network. ICMP can also be used by network administrators to troubleshoot network connectivity issues.
+
+## 8. IGMP
+**Utilization:** Multicast communication
+
+**Technology:** Internet Group Management Protocol (IGMP)
+
+**Data:** IGMP headers and data payloads
+
+**Layer:** Layer 3 (Network)
+
+**Year Created:** 1989
+
+**Purpose and Functions:** IGMP is a network layer protocol that is used to manage membership in IP multicast groups. It allows hosts to inform routers that they want to receive traffic for a particular multicast group. Routers use IGMP to build multicast distribution trees and forward multicast traffic to only those hosts that have explicitly requested it.
+
 
