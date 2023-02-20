@@ -78,3 +78,35 @@ Actions performed at this layer include:
 - Addressing and routing of data between devices
 - Packet fragmentation and reassembly
 - Network congestion control
+
+## Layer 2: Data Link
+
+The data link layer is responsible for reliable data transfer between adjacent network nodes. At this layer, data is framed and addressed for transmission over the physical layer. Common protocols used at this layer include Ethernet and Wi-Fi.
+
+Devices used at this layer include:
+
+- Network interface cards (NICs)
+- Switches
+- Bridges
+
+Actions performed at this layer include:
+
+- Framing and addressing of data packets for transmission
+- Error detection and correction
+- Flow control and access control
+
+## Layer 1: Physical
+
+The physical layer is responsible for the physical transmission of data over a network. At this layer, data is transmitted as raw bits over the physical medium, such as copper wire, fiber optic cable, or radio waves.
+
+Devices used at this layer include:
+
+- Network interface cards (NICs)
+- Repeaters
+- Hubs
+
+Actions performed at this layer include:
+
+- Transmission and reception of raw bit streams
+- Encoding and decoding of digital signals into physical signals
+- Establishment and termination of physical connections
