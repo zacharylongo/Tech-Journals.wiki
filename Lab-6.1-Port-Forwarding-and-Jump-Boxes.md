@@ -1,0 +1,1 @@
+*Include Netplan configuration, port fowarding on VYOS, Passwordless authentication to SSH, dealing with an invalnid known_hosts file and syslog config for authentication even forwardings)*
