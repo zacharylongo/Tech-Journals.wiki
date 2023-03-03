@@ -46,9 +46,9 @@ During this lab we setup our jumpbox and configured port forwarding. No large is
 * `set firewall name WAN-to-DMZ rule 20 destination port 22`
 * `set firewall name WAN-to-DMZ rule 20 protocol 'tcp'`
 
-#Jump:
+# Jump:
 
-##Base Setup:
+## Base Setup:
 
 * `sudo nano /etc/hostname `
 
