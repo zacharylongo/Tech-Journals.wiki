@@ -355,4 +355,31 @@ vim index.html
 The coolest page known to man
 :wq
 
+sudo systemctl enable nginx
+sudo systemctl start nginx
+sudo systemctl status nginx
+
+```
+
+### DHCP
+```
+sudo apt install isc-dhcp-server -y
+
+#backup
+cp /etc/dhcp/dhcpd.conf /etc/dhcp/dhcpd.conf.backup
+
+vim /etc/dhcp/dhcpd.conf
+
+subnet 172.16.150.0 netmask 255.255.255.0 {
+    option routers 172.16.150.2;
+    option subnet-mask 255.255.255.0;
+    option domain-name-servers 172.16.150.2;
+    range 172.16.150.100 172.16.150.150;
+    default-lease-time 3600;
+    max-lease-time 14400;
+    }
+
+
+systemctl enable dhcpd
+systemctl start dhcpd
 ```
