@@ -1,7 +1,7 @@
 ## How to upload firewall config
 
-1.  ``` Show config > DESIRED FILE NAME ```
+1.  On Firewall box: ``` Show config > DESIRED FILE NAME ``` 
 
-2. `scp DESIRED FILE NAME username@ip`
+2. On Firewall box ---> GUI box `scp DESIRED FILE NAME username@ip`
 
-3. Go to github code section on wiki and upload file
+3. On GUI box ---> Go to github code section on wiki and upload file
