@@ -254,7 +254,14 @@ set firewall name WAN-to-DMZ rule 20 protocol 'tcp'
 
 ## Traveler (10.0.17.27/24)
 
-### User Config/Hostname:
+### IP/Config/Hostname:
+
+
+* _IP: 10.0.17.15_
+* _GATEWAY: 10.0.17.2_
+* _SUBNET: 255.255.255.0_
+* _DNS: 10.0.17.2_
+
 
 ```
 $Password = Read-Host -AsSecureString
@@ -262,15 +269,5 @@ New-LocalUser "zach" -Password $Password -FullName "zach" -Description "Wow"
 Add-LocalGroupMember -Group "Administrators" -Member "zach"
 
 Rename-Computer -NewName "traveler-zach" -Restart
-
-```
-## Network Config
-
-```
-* _IP: 10.0.17.15_
-* _GATEWAY: 10.0.17.2_
-* _SUBNET: 255.255.255.0_
-* _DNS: 10.0.17.2_
-
 
 ```
