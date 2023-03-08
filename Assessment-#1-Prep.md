@@ -321,3 +321,38 @@ sudo reboot
 sudo deluser champuser
 
 ```
+
+### Network Setup:
+
+* IP: 172.16.50.3
+* GATEWAY: 172.16.50.2
+* SUBNNET: 255.255.255.0
+* DNS: 172.16.50.2
+### Example from (DT)
+![image](https://user-images.githubusercontent.com/71234688/223871679-c988663a-3a0a-47ce-bf32-75980b212ab2.png)
+
+
+### Username/hostname 
+
+```
+sudo adduser zach
+sudo usermod -aG sudo zach
+sudo hostnamectl set-hostname nginx-zach
+
+sudo reboot
+sudo deluser champuser
+
+```
+
+### NGINX
+
+```
+sudo apt install nginx -y
+
+cd /var/www/html
+vim index.html
+
+The coolest page known to man
+:wq
+
+```
