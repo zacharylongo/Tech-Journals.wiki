@@ -308,3 +308,16 @@ sudo -i
 cat /home/zach/travel.pub >> /home/jump-zach/.ssh/authorized_keys
 END
 ```
+## NGINIX (172.16.50.3/29)
+
+### User and hostname setup:
+
+```
+Sudo adduser zach
+sudo usermod -aG zach
+sudo hostnamectl set-hostname nginx-zach
+
+sudo reboot
+sudo deluser champuser
+
+```
