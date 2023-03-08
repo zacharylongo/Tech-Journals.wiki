@@ -258,12 +258,12 @@ set firewall name WAN-to-DMZ rule 20 protocol 'tcp'
 
 ```
 
-## Traveler (10.0.17.27/24)
+## Traveler (10.0.17.30/24)
 
 ### IP/Config/Hostname:
 
 
-* _IP: 10.0.17.15_
+* _IP: 10.0.17.30_
 * _GATEWAY: 10.0.17.2_
 * _SUBNET: 255.255.255.0_
 * _DNS: 10.0.17.2_
@@ -300,7 +300,7 @@ ssh-keygen.exe -f .\ssh-keys
 ### SFTP
 
 ```
-sftp zach@10.0.17.27:ssh-keys.pub
+sftp zach@10.0.17.30:ssh-keys.pub
 scp ssh-keys.pub zach@172.16.50.4:travel.pub
 
 ssh zach@172.16.50.4 
