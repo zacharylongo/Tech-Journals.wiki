@@ -295,7 +295,7 @@ ssh-keygen.exe -f .\ssh-keys
 
 ```
 sftp zach@10.0.17.27:ssh-keys.pub
-scp ssh-keys.pub david@172.16.50.4:travel.pub
+scp ssh-keys.pub zach@172.16.50.4:travel.pub
 
 ssh zach@172.16.50.4 
 sudo -i
