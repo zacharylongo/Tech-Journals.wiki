@@ -18,7 +18,13 @@ set interfaces ethernet eth0 address '10.0.17.130/24'
 
 ``` 
 
-Insert Traveler config
+wget - 0 edgeconf "https://raw.githubusercontent.com/zacharylongo/Tech-Journals/main/config"
+
+
+configure
+load edgeconf
+commit 
+save
 
 ```
 
