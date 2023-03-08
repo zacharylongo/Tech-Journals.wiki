@@ -50,3 +50,75 @@ del service ssh listen-address '0.0.0.0'
 set service ssh listen-address '172.16.150.2'
 
 ```
+### Set Interfaces
+
+```
+
+set interfaces ethernet eth0 address '10.0.17.130/24'
+set interfaces ethernet eth0 description 'SEC350-WAN'
+
+set interfaces ethernet eth1 address '172.16.50.2/29'
+set interfaces ethernet eth1 description 'ZACH-DMZ'
+
+set interfaces ethernet eth2 address '172.16.150.2/24'
+set interfaces ethernet eth2 description 'ZACH-LAN'
+
+```
+
+```
+set zone-policy zone DMZ from LAN firewall name 'LAN-to-DMZ'
+set zone-policy zone DMZ from WAN firewall name 'WAN-to-DMZ'
+set zone-policy zone DMZ interface 'eth1'
+
+set zone-policy zone LAN from DMZ firewall name 'DMZ-to-LAN'
+set zone-policy zone LAN from WAN firewall name 'WAN-to-LAN'
+set zone-policy zone LAN interface 'eth2'
+
+set zone-policy zone WAN from DMZ firewall name 'DMZ-to-WAN'
+set zone-policy zone WAN from LAN firewall name 'LAN-to-WAN'
+set zone-policy zone WAN interface 'eth0'
+
+```
+
+
+### DNS
+
+```
+set service dns forwarding allow-from '172.16.150.0/24'
+set service dns forwarding listen-address '172.16.50.2'
+set service dns forwarding listen-address '172.16.150.2'
+set service dns forwarding system
+set service dns forwarding allow-from '172.16.50.0/29'
+
+```
+
+### RIP
+
+```
+set protocols rip interface eth2
+set protocols rip network '172.16.50.0/29'
+
+```
+
+## NAT Rules
+
+### NAT Source from DMZ to WAN
+
+```
+
+set nat source rule 10 description 'NAT FROM DMZ to WAN'
+set nat source rule 10 outbound-interface 'eth0'
+set nat source rule 10 source address '172.16.50.0/29'
+set nat source rule 10 translation address 'masquerade'
+
+```
+
+### NAT from MGMT to WAN
+
+```
+set nat source rule 30 description 'NAT FROM MGMT to WAN'
+set nat source rule 30 outbound-interface 'eth0'
+set nat source rule 30 source address '172.16.200.0/28'
+set nat source rule 30 translation address 'masquerade'
+
+```
