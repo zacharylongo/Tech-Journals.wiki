@@ -76,3 +76,14 @@ If you navigate to <Modules > OSquery > Events you'll be able to see security ev
 
 ![image](https://user-images.githubusercontent.com/71234688/223909099-7a2a0a4b-e8cf-4636-b69b-5be945203f81.png)
 
+## Video: Breakdown
+https://drive.google.com/file/d/1xGBl9SphdpdessbUvM7LlsM7IFn7NdP4/view?usp=share_link
+
+## Sources:
+
+* https://www.osquery.io/
+* https://github.com/osquery/osquery
+* https://osquery.readthedocs.io/en/stable/introduction/sql/
+* https://orbital.amp.cisco.com/help/what-is-osquery/
+
+
