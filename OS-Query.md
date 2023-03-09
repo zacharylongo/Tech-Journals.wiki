@@ -58,7 +58,7 @@ Copy this example config into </etc/osquery/osquery.conf> This will create a sch
 ```
 ## Wazuh Config:
 
-Next, you must enable the osquery module adding the following to the groups <agents.conf> file in Wazuh. 
+Next, you must enable the osquery module adding the following to the groups `agents.conf` file in Wazuh. 
 
 _(After saving, restart the Wazuh Agent)_
 
