@@ -1,10 +1,10 @@
 # OSquery
 
 ## Video Breakdown:
-
+https://drive.google.com/file/d/119TVUCEUT8S18EAROUBF6GE4AxjQ11MF/view?usp=sharing
 **(This is not viewable if you happen to stumble upon this)**
 
-*https://drive.google.com/file/d/1l8ZN5PA8XfSvUXSWnv9mXXbJSAxJlK8X/view?usp=sharing*
+
 
 ## Installation and Config:
 
