@@ -69,3 +69,10 @@ Next, you must enable the osquery module adding the following to the groups <age
     </wodle>
 ```
 ![image](https://user-images.githubusercontent.com/71234688/223908442-ea88a2ab-711a-45e1-b806-2fd2dc7115f0.png)
+
+##  Output:
+
+If you navigate to <Modules > OSquery > Events you'll be able to see security events begin to appear. 
+
+![image](https://user-images.githubusercontent.com/71234688/223909099-7a2a0a4b-e8cf-4636-b69b-5be945203f81.png)
+
