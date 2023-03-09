@@ -60,7 +60,7 @@ Copy this example config into </etc/osquery/osquery.conf> This will create a sch
 
 Next, you must enable the osquery module adding the following to the groups <agents.conf> file in Wazuh. 
 
-(After saving, restart the Wazuh Agent)
+_(After saving, restart the Wazuh Agent)_
 
 
 ![image](https://user-images.githubusercontent.com/71234688/223908403-feacc6b5-9c3f-401f-955f-7e0eb5f17d7b.png)
