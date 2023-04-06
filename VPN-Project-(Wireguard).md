@@ -101,7 +101,9 @@ PersistentKeepalive = 21
 
 
 
+## Client Installation
 
+* Download client from the official website [HERE](https://download.wireguard.com/windows-client/)
 
 
 
