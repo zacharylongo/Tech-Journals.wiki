@@ -58,7 +58,7 @@ Copy this format for your config:
 [Interface]
 Address = 10.0.0.1/24
 SaveConfig = true
-PrivateKey = $(sudo cat /etc/wireguard/privatekey-server)
+PrivateKey = **INSERT PRIVATE KEY**
 ListenPort = 51820
 PreUp = sysctl -w net.ipv4.ip_forward=1
 PreUp = iptables -t nat -A PREROUTING -p tcp -d 10.0.0.1 --dport 3389 -j DNAT --to-destination 172.16.200.11:3389
@@ -66,7 +66,7 @@ PreUp = iptables -t nat -A POSTROUTING -o $adapter_name -j MASQUERADE
 PostDown = iptables -t nat -D POSTROUTING -o $adapter_name -j MASQUERADE
 PostDown = iptables -t nat -D PREROUTING -p tcp -d 10.0.0.1 --dport 3389 -j DNAT --to-destination 172.16.200.11:3389
 [Peer]
-PublicKey = $(sudo cat /etc/wireguard/publickey-client)
+PublicKey = **INSERT PUBLIC KEY**
 AllowedIPs = 10.0.0.2/32
 PersistentKeepalive = 21
 ```
