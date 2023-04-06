@@ -85,7 +85,7 @@ PersistentKeepalive = 21
 
 
 
-Config Changes:
+### Config Insights:
 
 * `PreUp = sysctl -w net.ipv4.ip_forward=1` enables IP forwarding on the server, which allows packets to be forwarded between different networks.
 
