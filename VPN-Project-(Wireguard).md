@@ -54,7 +54,7 @@ set firewall name DMZ-to-WAN rule 999 source address 172.16.50.4
 Next, VI into `/etc/wireguard/wg0.conf`
 
 Copy this format for your config:
-
+```
 [Interface]
 Address = 10.0.0.1/24
 SaveConfig = true
@@ -69,7 +69,7 @@ PostDown = iptables -t nat -D PREROUTING -p tcp -d 10.0.0.1 --dport 3389 -j DNAT
 PublicKey = $(sudo cat /etc/wireguard/publickey-client)
 AllowedIPs = 10.0.0.2/32
 PersistentKeepalive = 21
-
+```
 ***
 
 
