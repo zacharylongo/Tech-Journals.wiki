@@ -7,7 +7,7 @@ To allow traffic from the WAN interface to the DMZ interface, a new rule must be
 set firewall name WAN-to-DMZ rule 30 description 'Port Forward Wireguard from jump'
 set firewall name WAN-to-DMZ rule 30 destination address '172.16.50.4'
 set firewall name WAN-to-DMZ rule 30 destination port '51820'
-set firewall name WAN-to-DMZ rule 30 protocol 'udp' ```
+set firewall name WAN-to-DMZ rule 30 protocol 'udp'
 
 To set up port forwarding from the WAN interface to the WireGuard in the DMZ, NAT destination rules must be set:
 
