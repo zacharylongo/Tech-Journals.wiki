@@ -38,22 +38,21 @@ sudo apt install wireguard``` done after adding rule 999 to DMZ-to-WAN
 
 
 
-`sudo nano /etc/wireguard/wg0.conf creates a WireGuard configuration file (replace PrivateKey with server private key, replace PublicKey with clients publickey).`
+`sudo vi /etc/wireguard/wg0.conf` creates a WireGuard configuration file (replace PrivateKey with server private key, replace PublicKey with clients publickey).
 
 
 
+Config Changes:
 
-Changes explained:
+* `PreUp = sysctl -w net.ipv4.ip_forward=1` enables IP forwarding on the server, which allows packets to be forwarded between different networks.
 
-* PreUp = sysctl -w net.ipv4.ip_forward=1 enables IP forwarding on the server, which allows packets to be forwarded between different networks.
+* `PreUp = iptables -t nat -A PREROUTING -p tcp -d 192.168.0.1 --dport 3389 -j DNAT --to-destination 172.16.200.11:3389` sets up a destination NAT rule that forwards incoming TCP traffic on port 3389 (RDP) from the VPN client to the target machine's IP address (172.16.200.11) and port number (also 3389).
 
-* PreUp = iptables -t nat -A PREROUTING -p tcp -d 192.168.0.1 --dport 3389 -j DNAT --to-destination 172.16.200.11:3389 sets up a destination NAT rule that forwards incoming TCP traffic on port 3389 (RDP) from the VPN client to the target machine's IP address (172.16.200.11) and port number (also 3389).
+* `PostDown = iptables -t nat -D PREROUTING -p tcp -d 192.168.0.1 --dport 3389 -j DNAT --to-destination 172.16.200.11:3389` removes the PREROUTING NAT rule after the VPN connection is terminated.
 
-* PostDown = iptables -t nat -D PREROUTING -p tcp -d 192.168.0.1 --dport 3389 -j DNAT --to-destination 172.16.200.11:3389 removes the PREROUTING NAT rule after the VPN connection is terminated.
+* `PreUp = iptables -t nat -A POSTROUTING -o ens160 -j MASQUERADE` sets up a source NAT rule that masquerades the VPN client's IP address with the VPN server's IP address (192.168.0.1) when traffic is forwarded from the VPN server to the target machine.
 
-* PreUp = iptables -t nat -A POSTROUTING -o ens160 -j MASQUERADE sets up a source NAT rule that masquerades the VPN client's IP address with the VPN server's IP address (192.168.0.1) when traffic is forwarded from the VPN server to the target machine.
-
-* PostDown = iptables -t nat -D POSTROUTING -o ens160 -j MASQUERADE removes the POSTROUTING NAT rule after the VPN connection is terminated.
+* `PostDown = iptables -t nat -D POSTROUTING -o ens160 -j MASQUERADE` removes the POSTROUTING NAT rule after the VPN connection is terminated.
 
 
 
