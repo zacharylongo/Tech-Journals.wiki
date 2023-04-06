@@ -31,30 +31,57 @@ set firewall name DMZ-to-WAN rule 999 source address 172.16.50.4
 ### MAKE SURE TO DELETE RULE 999, IT WOULD BE POOR PRACTICE TO NOT DO SO
 
 ## WireGuard installation
-`sudo apt update`
+* `sudo apt update`
 
-`sudo apt install wireguard -y`
+* `sudo apt install wireguard -y`
 
-`sudo umask 077`
+* `sudo umask 077`
 
-`sudo mkdir -p /etc/wireguard/`
+* `sudo mkdir -p /etc/wireguard/`
 
 ### Key Generation
 
-`sudo wg genkey | sudo tee /etc/wireguard/privatekey-server | wg pubkey | sudo tee /etc/wireguard/publickey-server`
-`sudo wg genkey | sudo tee /etc/wireguard/privatekey-client | wg pubkey | sudo tee /etc/wireguard/publickey-client`
+* `sudo wg genkey | sudo tee /etc/wireguard/privatekey-server | wg pubkey | sudo tee /etc/wireguard/publickey-server`
+* `sudo wg genkey | sudo tee /etc/wireguard/privatekey-client | wg pubkey | sudo tee /etc/wireguard/publickey-client`
+***
+
 
 ### Server Config
 
-`sudo touch /etc/wireguard/wg0.conf`
-`sudo chmod 600 /etc/wireguard/wg0.conf`
-`sudo tee -a /etc/wireguard/wg0.con`
+* `sudo touch /etc/wireguard/wg0.conf`
+* `sudo chmod 600 /etc/wireguard/wg0.conf`
+
+Next, VI into `/etc/wireguard/wg0.conf`
+
+Copy this format for your config:
+
+[Interface]
+Address = 10.0.0.1/24
+SaveConfig = true
+PrivateKey = $(sudo cat /etc/wireguard/privatekey-server)
+ListenPort = 51820
+PreUp = sysctl -w net.ipv4.ip_forward=1
+PreUp = iptables -t nat -A PREROUTING -p tcp -d 10.0.0.1 --dport 3389 -j DNAT --to-destination 172.16.200.11:3389
+PreUp = iptables -t nat -A POSTROUTING -o $adapter_name -j MASQUERADE
+PostDown = iptables -t nat -D POSTROUTING -o $adapter_name -j MASQUERADE
+PostDown = iptables -t nat -D PREROUTING -p tcp -d 10.0.0.1 --dport 3389 -j DNAT --to-destination 172.16.200.11:3389
+[Peer]
+PublicKey = $(sudo cat /etc/wireguard/publickey-client)
+AllowedIPs = 10.0.0.2/32
+PersistentKeepalive = 21
+
+***
+
+
+
+
+
 
 * `wg genkey | tee /etc/wireguard/private.key | wg pubkey > /etc/wireguard/server_public_key` writes the private key to the file "/etc/wireguard/private.key", and writes the corresponding public key to the file "/etc/wireguard/server_public_key".
 
 
 
-`sudo vi /etc/wireguard/wg0.conf` creates a WireGuard configuration file (replace PrivateKey with server private key, replace PublicKey with clients publickey).
+* `sudo vi /etc/wireguard/wg0.conf` creates a WireGuard configuration file (replace PrivateKey with server private key, replace PublicKey with clients publickey).
 
 
 
