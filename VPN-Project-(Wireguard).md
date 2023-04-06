@@ -33,13 +33,12 @@ set firewall name DMZ-to-WAN rule 999 source address 172.16.50.4
 ## WireGuard installation
 sudo apt install wireguard``` done after adding rule 999 to DMZ-to-WAN
 
-Before continuing: sudo -i elevates us to root on jump, necessary for next steps.
 
-wg genkey | tee /etc/wireguard/private.key | wg pubkey > /etc/wireguard/server_public_key writes the private key to the file "/etc/wireguard/private.key", and writes the corresponding public key to the file "/etc/wireguard/server_public_key".
+* `wg genkey | tee /etc/wireguard/private.key | wg pubkey > /etc/wireguard/server_public_key` writes the private key to the file "/etc/wireguard/private.key", and writes the corresponding public key to the file "/etc/wireguard/server_public_key".
 
-The next step in the guide asks me to decide between PIv4 or IPv6 peers. I went with IPv4 addressing block because our network is utilizing IPv4 strictly as of now. I will use the: 192.168.0.0 to 192.168.255.255 (192.168/16 prefix). 192.168.0.1 will be my servers IP.
 
-sudo nano /etc/wireguard/wg0.conf creates a WireGuard configuration file (replace PrivateKey with server private key, replace PublicKey with clients publickey).
+
+`sudo nano /etc/wireguard/wg0.conf creates a WireGuard configuration file (replace PrivateKey with server private key, replace PublicKey with clients publickey).`
 
 
 
