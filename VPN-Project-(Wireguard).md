@@ -105,8 +105,18 @@ PersistentKeepalive = 21
 
 * Download client from the official website [HERE](https://download.wireguard.com/windows-client/)
 
+* After installation, copy over `client1.conf` from your server box. In my case I was having issues using SCP, so in a pinch one can simply manually create the file. If you run into trouble, use this formatting:
+
+![image](https://user-images.githubusercontent.com/71234688/230264162-bb9d6773-d965-4a83-a4d5-841c0884db10.png)
+
+[Source](https://blog.francium.tech/wireguard-vpn-server-and-client-configuration-abe8a18e8192)
+
+* By clicking the "Add Tunnel" option as shown below, you will see that you have the option to import config.
+
+![image](https://user-images.githubusercontent.com/71234688/230264427-e70564f7-c9f0-419e-8f4c-f7a08bf57a29.png)
 
 
+* If successful, you should be able to observe the handshake in the log tab when you click on the tunnel.
 
 
 
