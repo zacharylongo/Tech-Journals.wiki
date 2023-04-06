@@ -31,8 +31,24 @@ set firewall name DMZ-to-WAN rule 999 source address 172.16.50.4
 ### MAKE SURE TO DELETE RULE 999, IT WOULD BE POOR PRACTICE TO NOT DO SO
 
 ## WireGuard installation
-sudo apt install wireguard``` done after adding rule 999 to DMZ-to-WAN
+`sudo apt update`
 
+`sudo apt install wireguard -y`
+
+`sudo umask 077`
+
+`sudo mkdir -p /etc/wireguard/`
+
+### Key Generation
+
+`sudo wg genkey | sudo tee /etc/wireguard/privatekey-server | wg pubkey | sudo tee /etc/wireguard/publickey-server`
+`sudo wg genkey | sudo tee /etc/wireguard/privatekey-client | wg pubkey | sudo tee /etc/wireguard/publickey-client`
+
+### Server Config
+
+`sudo touch /etc/wireguard/wg0.conf`
+`sudo chmod 600 /etc/wireguard/wg0.conf`
+`sudo tee -a /etc/wireguard/wg0.con`
 
 * `wg genkey | tee /etc/wireguard/private.key | wg pubkey > /etc/wireguard/server_public_key` writes the private key to the file "/etc/wireguard/private.key", and writes the corresponding public key to the file "/etc/wireguard/server_public_key".
 
