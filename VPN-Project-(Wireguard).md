@@ -28,4 +28,14 @@ set firewall name DMZ-to-WAN rule 999 action accept
 set firewall name DMZ-to-WAN rule 999 source address 172.16.50.4
 ```
 
-### MAKE SURE TO DELETE THIS RULE 999, IT WOULD BE POOR PRACTICE TO NOT DO SO
+### MAKE SURE TO DELETE RULE 999, IT WOULD BE POOR PRACTICE TO NOT DO SO
+
+## WireGuard installation
+
+To install WireGuard
+
+```shell
+require 'redcarpet'
+markdown = Redcarpet.new("Hello World!")
+puts markdown.to_html
+```
