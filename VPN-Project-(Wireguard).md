@@ -35,7 +35,14 @@ set firewall name DMZ-to-WAN rule 999 source address 172.16.50.4
 To install WireGuard
 
 ```shell
-require 'redcarpet'
-markdown = Redcarpet.new("Hello World!")
-puts markdown.to_html
+sudo apt update
+
+sudo apt install wireguard -y
+
+#Changes necessary file permissions
+sudo umask 077
+
+#Creates WireGuard directory
+sudo mkdir -p /etc/wireguard/
+
 ```
