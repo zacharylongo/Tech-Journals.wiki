@@ -77,15 +77,17 @@ PersistentKeepalive = 21
 
 
 
+
+
+### Config Insights:
+
+
 * `wg genkey | tee /etc/wireguard/private.key | wg pubkey > /etc/wireguard/server_public_key` writes the private key to the file "/etc/wireguard/private.key", and writes the corresponding public key to the file "/etc/wireguard/server_public_key".
 
 
 
 * `sudo vi /etc/wireguard/wg0.conf` creates a WireGuard configuration file (replace PrivateKey with server private key, replace PublicKey with clients publickey).
 
-
-
-### Config Insights:
 
 * `PreUp = sysctl -w net.ipv4.ip_forward=1` enables IP forwarding on the server, which allows packets to be forwarded between different networks.
 
