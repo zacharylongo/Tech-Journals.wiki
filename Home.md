@@ -9,6 +9,7 @@
 * [[SYS320-F22]]
 * [[NET330-F22]]
 * [[SEC350-S22]]
+* [[SYS350-F23]]
 ## Subject "Cheat Sheets"
 * [[Networking]]
 * [[System Administration]]
