@@ -25,3 +25,4 @@ done
 
 ## Reflection:
 
+* Overall I encountered little to no errors in the completion of this assignment. In the future I should spend more time looking into regular expressions as I have been chronically underexposed to them.
