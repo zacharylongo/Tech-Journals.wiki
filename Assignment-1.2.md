@@ -16,4 +16,6 @@ done
 
 
 ### Example 2
+* The following script 
+
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/f09b1d64-b687-436a-8cc4-d1e93248092e)
