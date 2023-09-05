@@ -5,4 +5,4 @@
 ### Example 1
 ![Tech journal #1](https://github.com/zacharylongo/Tech-Journals/assets/71234688/a5b1957f-f7b1-40d0-a403-967af0b3c36d)
 
-* The above script
+* The above script pings the IP range and if a response is received it will pipe the IP address to a text file titled "sweep.txt"
