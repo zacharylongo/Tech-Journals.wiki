@@ -50,4 +50,6 @@ done
 
 ## Reflection:
 
-* Overall I encountered little to no errors in the completion of this assignment. In the future I should spend more time looking into regular expressions as I have been chronically underexposed to them.
+* Overall I had little issue with this lab outside of `10.0.5.31` being down. (which impacted my results in two deliverables)
+
+* A key takeaway is that `/dev/tcp/thehostip/thetcpport` is not an actual file/directory and is a placeholder for bash to be able to interact with network connections.
