@@ -42,6 +42,8 @@ for host in $(cat "$hostfile"); do
 done
 ```
 
+* The above script is based off of the one presented in the lab with extra functions that check if the hostfile/portfile exist and whether `timeout` is installed or not.
+
 
 
 ***
