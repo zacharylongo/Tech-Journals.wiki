@@ -1,6 +1,6 @@
 ## Commands and Overview
 
-* **The main goals of the assignment were to create simple scripts to ping hosts (and analyze the outputs in WireShark).**
+* **The main goals of the assignment were to create enhanced Nmap scanning scripts (and analyze the outputs in WireShark).**
 
 ### Scripts created:
 ```
