@@ -10,7 +10,7 @@ nmap -p 135,139,445,3389 -A -sV --script=default,discovery -T4 --traceroute 10.0
 
 * The above script runs an Nmap scan on ports 135,139,445,3389, displays all given information `-A` , shows version data `-sV` , runs Nmap scripts and performs a 4-hop traceroute on the target IP.
 
-* Plain and simple: [these](https://github.com/zacharylongo/Tech-Journals/wiki/Nmap-cheat-sheet))
+* Plain and simple: [these] (https://github.com/zacharylongo/Tech-Journals/wiki/Nmap-cheat-sheet))
 
 
 
