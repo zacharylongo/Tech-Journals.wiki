@@ -1,7 +1,4 @@
 ## Nmap Flags
-
-Here is a list of some common Nmap flags and their descriptions:
-
 | Flag                | Description                                           |
 |---------------------|-------------------------------------------------------|
 | `-sS`               | TCP SYN scan: This scan sends SYN packets to target ports. It's the default scan type if none is specified. |
@@ -18,6 +15,16 @@ Here is a list of some common Nmap flags and their descriptions:
 | `-T`                | Timing template: Specifies timing and performance options. Example: `-T4`. |
 | `-iL`               | Input from list: Reads target IP addresses or hostnames from a file. Example: `-iL targets.txt`. |
 | `-exclude`          | Excludes hosts: Excludes specified hosts from the scan. Example: `--exclude 192.168.1.1`. |
+| `-Pn`               | No ping: Treats all hosts as online, skipping host discovery (ping scan). |
+| `-sn`               | Ping Scan: Disables port scanning and only performs host discovery. |
+| `-F`                | Fast scan: Scans only the 100 most common ports.     |
+| `-p-`               | Scan all ports: Scans all 65535 ports.                |
+| `-r`                | Scan random ports: Scans ports in random order.       |
+| `-sN`               | Null scan: Sends packets with no TCP flags set.       |
+| `-sF`               | FIN scan: Sends packets with the FIN flag set.        |
+| `-sX`               | Xmas scan: Sends packets with the FIN, PSH, and URG flags set. |
+| `-sM`               | Maimon scan: Sends packets with the FIN and ACK flags set. |
+| `-sP`               | Ping scan: Only performs host discovery without port scanning. |
+| `--top-ports`       | Top N ports: Specifies the number of most common ports to scan. Example: `--top-ports 10`. |
 
-Please refer to the [Nmap documentation](https://nmap.org/book/man-briefoptions.html) for a complete list of Nmap flags and their descriptions.
-
+Please refer to the [Nmap documentation](https://nmap.org/book/man-briefoptions.html) for additional flags and detailed descriptions.
