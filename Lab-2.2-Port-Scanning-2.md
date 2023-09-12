@@ -16,6 +16,6 @@ nmap -p 135,139,445,3389 -A -sV --script=default,discovery -T4 --traceroute 10.0
 
 ## Reflection:
 
-* Overall I had little issue with this lab outside of `10.0.5.31` being down. (which impacted my results in two deliverables)
+* Overall I encountered zero errors in this lab and was able to develop my skills in scripting (Now specifically [Nmap and its flags](https://github.com/zacharylongo/Tech-Journals/wiki/Nmap-cheat-sheet))
 
-* A key takeaway is that `/dev/tcp/thehostip/thetcpport` is not an actual file/directory and is a placeholder for bash to be able to interact with network connections.
+* Before this lab I was unaware that Nmap had built in scripts (or that the --script flag existed for that matter)
