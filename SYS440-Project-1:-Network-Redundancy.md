@@ -83,17 +83,20 @@ set interfaces ethernet eth2 description OPT
 
 ### DNS Lan to WAN:
 
+```
 set service dns forwarding allow-from 10.0.5.0/24
 set service dns forwarding listen-address 10.0.5.1
 set service dns forwarding system
+```
 
 ### NAT LAN to WAN:
 
+```
 set nat source rule 10 description 'NAT FROM LAN to WAN'
 set nat source rule 10 outbound-interface eth0
 set nat source rule 10 source address 10.0.5.0/24
 set nat source rule 10 translation address masquerade
+```
 
-S
 
 
