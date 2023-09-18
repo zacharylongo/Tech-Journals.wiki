@@ -26,3 +26,19 @@ for i in {1..254}; do host 10.0.5.$i 10.0.5.22 | awk '{print $1, "("$NF")"}'; do
 
 ```
 * This one-liner iterates through the IP addresses from 10.0.5.1 to 10.0.5.254, performs DNS lookups using the host command with the specified DNS server (10.0.5.22), and formats the output as "hostname (IP address)".
+
+### Deliverable #7 Script and Output:
+
+```
+awk '{if ($5 ~ /^[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+$/) ips[++ip_count] = $5; else domains[++domain_count] = $5;}
+  END {
+    printf("IP\tDomain\n");
+    for (i = 1; i <= (ip_count > domain_count ? ip_count : domain_count); i++) {
+      printf("%s\t%s\n", ips[i], domains[i]);
+    }
+  }' zt.txt | sort
+
+```
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/c15b9f9e-5729-4c53-b4e4-3d0b7d2337b8)
+
+* _The results are not pretty, however you can make semblance of them..._
