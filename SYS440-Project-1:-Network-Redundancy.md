@@ -165,5 +165,55 @@ set nat destination rule 30 translation port 22
 
 * Use [this link (Creds to the Lads of CNCS)](https://www.digitalocean.com/community/tutorials/how-to-set-up-multi-factor-authentication-for-ssh-on-centos-7)
 
+### Vyos1 Config: 
 
+*This config includes Eth2(Opt) which is non-essential for this lab. After talking with several others during the lab, I decided to do this config ahead of time
+
+```
+
+set high-availability vrrp group langroup0 address 10.0.5.1/24
+set high-availability vrrp group langroup0 interface 'eth1'
+set high-availability vrrp group langroup0 priority '200'
+set high-availability vrrp group langroup0 vrid '10'
+set high-availability vrrp group optgroup0 address 10.0.6.1/24
+set high-availability vrrp group optgroup0 interface 'eth2'
+set high-availability vrrp group optgroup0 priority '200'
+set high-availability vrrp group optgroup0 vrid '20'
+set high-availability vrrp group wangroup11 address 10.0.17.111/24
+set high-availability vrrp group wangroup11 interface 'eth0'
+set high-availability vrrp group wangroup11 priority '200'
+set high-availability vrrp group wangroup11 vrid '161'
+set interfaces ethernet eth0 address '10.0.17.21/24'
+set interfaces ethernet eth0 description 'WAN'
+set interfaces ethernet eth1 address '10.0.5.2/24'
+set interfaces ethernet eth1 description 'LAN'
+set interfaces ethernet eth2 address '10.0.6.2/24'
+set interfaces ethernet eth2 description 'OPT'
+set nat destination rule 20 description 'HTTP->WEB01'
+set nat destination rule 20 destination address '10.0.17.111'
+set nat destination rule 20 destination port '80'
+set nat destination rule 20 inbound-interface 'eth0'
+set nat destination rule 20 protocol 'tcp'
+set nat destination rule 20 translation address '10.0.5.100'
+set nat destination rule 20 translation port '80'
+set nat destination rule 30 description 'SSH->WEB01'
+set nat destination rule 30 destination address '10.0.17.111'
+set nat destination rule 30 destination port '22'
+set nat destination rule 30 inbound-interface 'eth0'
+set nat destination rule 30 protocol 'tcp'
+set nat destination rule 30 translation address '10.0.5.100'
+set nat destination rule 30 translation port '22'
+set nat source rule 10 description 'NAT FROM LAN to WAN'
+set nat source rule 10 outbound-interface 'eth0'
+set nat source rule 10 source address '10.0.5.0/24'
+set nat source rule 10 translation address 'masquerade'
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+set service dns forwarding allow-from '10.0.5.0/24'
+set service dns forwarding listen-address '10.0.5.1'
+set service dns forwarding system
+set service ssh listen-address '0.0.0.0'
+set system host-name 'vyos1-zach'
+set system name-server '10.0.17.2'
+
+```
 
