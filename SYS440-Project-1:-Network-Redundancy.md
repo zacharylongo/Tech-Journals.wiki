@@ -97,6 +97,44 @@ set nat source rule 10 outbound-interface eth0
 set nat source rule 10 source address 10.0.5.0/24
 set nat source rule 10 translation address masquerade
 ```
+## VRRP
+
+### VRRP LAN:
+
+```
+set high-availability vrrp group langroup0 vrid 10
+set high-availability vrrp group langroup0 interface eth1
+set high-availability vrrp group langroup0 address 10.0.5.1/24
+# For vyos01
+set high-availability vrrp group langroup0 priority 200
+# For vyos02
+set high-availability vrrp group langroup0 priority 100
+
+```
+
+### VRRP WAN:
+
+```
+set high-availability vrrp group wangroup11 vrid 161
+set high-availability vrrp group wangroup11 interface eth0
+set high-availability vrrp group wangroup11 address 10.0.17.111/24
+# For vyos01
+set high-availability vrrp group wangroup11 priority 200
+# For vyos02
+set high-availability vrrp group wangroup11 priority 100
+```
+
+### VRRP OPT:
+
+```
+set high-availability vrrp group optgroup0 vrid 20
+set high-availability vrrp group optgroup0 interface eth2
+set high-availability vrrp group optgroup0 address 10.0.6.1/24
+# For vyos01
+set high-availability vrrp group optgroup0 priority 200
+# For vyos02
+set high-availability vrrp group optgroup0 priority 100
+```
 
 
 
