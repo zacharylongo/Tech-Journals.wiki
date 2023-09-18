@@ -1,5 +1,6 @@
-## Goal: Create DNS enumeration scripts
+# Goal: Create DNS enumeration scripts
 
+## Deliverable Scripts of note:
 
 ### Deliverable #1 Script
 
@@ -42,3 +43,7 @@ awk '{if ($5 ~ /^[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+$/) ips[++ip_count] = $5; else do
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/c15b9f9e-5729-4c53-b4e4-3d0b7d2337b8)
 
 * _The results are not pretty, however you can make semblance of them..._
+
+## Reflection:
+
+* Overall I believe I have a pretty good grasp of the scripting needed for this lab. In the future I'd like to spend more time working on formatting and continuing the trend of making one-liners as I have in class. Whilst powershell scripts that you can save definitely have their advantages, I think the ability for me to condense my work into one-liners is absolutely indispensable for rapid fire scripting.
