@@ -38,6 +38,29 @@ Set Hostname:
 
 `set system host-name **Insert Hostname here**`
 
+Change password on default Vyos user:
+
+`set sytem login user vyos authentication plaintext-password`
+
+Make new user:
+
+`set sytem login user *Insert user here* full name "*Insert name as string here*" `
+
+* Ensure to use quotation marks.
+
+Set Interfaces:
+
+### Vyos 1:
+
+```
+set interfaces ethernet eth0 address 10.0.17.21/24
+set interfaces ethernet eth1 address 10.0.5.2/24
+set interfaces ethernet eth2 address 10.0.6.2/24
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+set system name-server 10.0.17.2
+```
+
+
 
 
 
