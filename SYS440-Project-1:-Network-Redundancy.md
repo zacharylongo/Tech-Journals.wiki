@@ -2,7 +2,7 @@
 
 ### Set Hostname:
 
-*This is assumed you know how to set a hostname on Xubuntu. `Advanced network settings` tab should give you what you need.
+* This is assumed you know how to set a hostname on Xubuntu. `Advanced network settings` tab should give you what you need.
 
 Change champuser Passwd and add zach user:
 
@@ -10,3 +10,9 @@ Change champuser Passwd and add zach user:
 adduser zach
 passwd zach
 usermod -aG wheel zach
+
+###  WAN Networking Settings:
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/67701270-f7a8-4a82-9ba8-196c2184aa83)
+
+###  LAN Networking Settings:
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/0a4ae9eb-9b0c-4637-a2d4-ce89ebe2bab8)
