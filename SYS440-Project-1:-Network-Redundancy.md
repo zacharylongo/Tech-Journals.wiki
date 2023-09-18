@@ -20,6 +20,8 @@ usermod -aG wheel zach
 
 ### Web01 Setup:
 
+* Insert NMtui Screenshot here
+
 * **Add Zach user**
 ```
 adduser zach
@@ -27,6 +29,14 @@ passwd zach
 usermod -aG wheel zach
 
 ```
+Permit SSH and HTTP:
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/6a11bf8d-6c44-46f8-93ce-2ec9d8c33076)
+
+### Vyos Boxes: Vyos1 and Vyos2
+
+Set Hostname:
+
+`set system host-name **Insert Hostname here**`
 
 
 
