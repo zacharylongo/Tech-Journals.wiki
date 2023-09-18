@@ -17,13 +17,14 @@ for ($i = $StartIpAddress; $i -le $EndIpAddress; $i++) {
     $IpAddressToResolve = "$NetworkPrefix.$i"
     
     # Resolve the IP address using the specified DNS server
-    $result = Resolve-DnsName -DnsOnly $IpAddressToResolve -Server $DnsServer -ErrorAction Ignore
+    $result = Resolve-DnsName -Name $IpAddressToResolve -Server $DnsServer -ErrorAction Ignore
     
-    # Output the result (you can customize this part as needed)
+    # Output the result (IP address and DNS name)
     if ($result) {
-        Write-Host "Resolved $($result.QueryName) to $($result.QueryResult)"
+        Write-Host "Resolved $IpAddressToResolve to $($result.NameHost)"
     } else {
         Write-Host "Failed to resolve $IpAddressToResolve"
     }
 }
+
 ```
