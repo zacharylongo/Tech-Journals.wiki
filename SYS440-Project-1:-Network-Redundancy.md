@@ -10,6 +10,7 @@ Change champuser Passwd and add zach user:
 adduser zach
 passwd zach
 usermod -aG wheel zach
+```
 
 ###  WAN Networking Settings:
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/67701270-f7a8-4a82-9ba8-196c2184aa83)
