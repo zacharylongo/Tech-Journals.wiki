@@ -136,5 +136,34 @@ set high-availability vrrp group optgroup0 priority 200
 set high-availability vrrp group optgroup0 priority 100
 ```
 
+## Port Forwarding (Do this on both Vyos1 and Vyos2)
+
+### Port 80 for Web01
+
+```
+set nat destination rule 20 description 'HTTP->WEB01'
+set nat destination rule 20 destination address 10.0.17.111
+set nat destination rule 20 destination port 80
+set nat destination rule 20 inbound-interface eth0
+set nat destination rule 20 protocol tcp
+set nat destination rule 20 translation address 10.0.5.100
+set nat destination rule 20 translation port 80
+```
+
+### Port 22 for Web01
+
+```
+set nat destination rule 30 description 'SSH->WEB01'
+set nat destination rule 30 destination address 10.0.17.111
+set nat destination rule 30 destination port 22
+set nat destination rule 30 inbound-interface eth0
+set nat destination rule 30 protocol tcp
+set nat destination rule 30 translation address 10.0.5.100
+set nat destination rule 30 translation port 22
+```
+## 2FA
+
+* Use [this link (Creds to the Lads of CNCS)](https://www.digitalocean.com/community/tutorials/how-to-set-up-multi-factor-authentication-for-ssh-on-centos-7)
+
 
 
