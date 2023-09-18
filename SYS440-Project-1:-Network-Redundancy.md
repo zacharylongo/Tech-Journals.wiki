@@ -1,6 +1,6 @@
 ## Base Configurations: Xubuntu-WAN and LAN
 
-### Set Hostname:
+### Set Hostname / Initial User creation:
 
 * This is assumed you know how to set a hostname on Xubuntu. `Advanced network settings` tab should give you what you need.
 
