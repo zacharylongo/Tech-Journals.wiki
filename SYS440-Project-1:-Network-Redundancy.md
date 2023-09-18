@@ -21,10 +21,12 @@ usermod -aG wheel zach
 ### Web01 Setup:
 
 * **Add Zach user**
+```
 adduser zach
 passwd zach
 usermod -aG wheel zach
 
+```
 
 
 
