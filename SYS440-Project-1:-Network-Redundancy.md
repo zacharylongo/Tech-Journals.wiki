@@ -60,6 +60,25 @@ set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
 set system name-server 10.0.17.2
 ```
 
+### Vyos 2:
+
+```
+set interfaces ethernet eth0 address 10.0.17.81/24
+set interfaces ethernet eth1 address 10.0.5.3/24
+set interfaces ethernet eth2 address 10.0.6.3/24
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+set system name-server 10.0.17.2
+```
+
+### Both (Vyos1 and Vyos2)
+
+```
+set interfaces ethernet eth0 description WAN
+set interfaces ethernet eth1 description LAN
+set interfaces ethernet eth2 description OPT
+
+```
+
 
 
 
