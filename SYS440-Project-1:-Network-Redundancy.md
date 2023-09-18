@@ -17,3 +17,15 @@ usermod -aG wheel zach
 
 ###  LAN Networking Settings:
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/0a4ae9eb-9b0c-4637-a2d4-ce89ebe2bab8)
+
+### Web01 Setup:
+
+* **Add Zach user**
+adduser zach
+passwd zach
+usermod -aG wheel zach
+
+
+
+
+
