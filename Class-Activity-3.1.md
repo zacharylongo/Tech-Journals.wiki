@@ -19,3 +19,9 @@ nmap -p 53 --open -Pn -oG - 10.0.5.0/24 | grep -oE '\b([0-9]{1,3}\.){3}[0-9]{1,3
 * `sort -u`: Sorts and lists the unique IP addresses.
 
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/35c0c752-25e7-4afd-93ca-e7f822e7694a)
+
+### Deliverable #6 Script:
+```
+for i in {1..254}; do host 10.0.5.$i 10.0.5.22 | awk '{print $1, "("$NF")"}'; done
+
+```
