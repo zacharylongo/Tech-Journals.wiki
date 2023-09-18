@@ -9,7 +9,7 @@ for i in {1..254}; do nmap -p 53 -Pn 10.0.5.$i; done
 ```
 * _This is a hilarious inefficient way to do this.... It outputs all the info individually rather than as an easy to read list_
 
-### Deliverable #5 Script and output:\
+### Deliverable #5 Script and output:
 
 ```
 nmap -p 53 --open -Pn -oG - 10.0.5.0/24 | grep -oE '\b([0-9]{1,3}\.){3}[0-9]{1,3}\b' | sort -u > dns-servers2.txt
