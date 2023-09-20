@@ -20,4 +20,9 @@
 
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/9452ff58-7c45-40b2-815f-98e54e05a87f)
 
+Next, I navigated to "Remote Control" and clicked the "ikVM/HTML5" tab
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/2345815b-fbbc-43e2-8790-821354047120)
+
+
 
