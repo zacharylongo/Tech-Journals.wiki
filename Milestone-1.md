@@ -61,6 +61,16 @@ After this, make sure to select the smallest drive. Which in this case was the M
 
 * Next go to "IPv4 Configuration" and input your IP info. In my case this was `192.168.7.19` with a /24 subnet and a gateway of `192.168.7.250`
 
+* Then go into "DNS Configuration" and set your DNS server. In my case it was `192.168.4.4` for my primary DNS Server and '192.168.4.5` as the alternate.
+
+* Finally, create a DNS suffix. Mine was `cyber.local` Press ESC, apply changes and restart the box (Saying yes to the prompts you get)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/32e09553-919a-4474-939b-f6f0b93757db)
+
+* Now you should be able to access your ESXI! (By typing in its IP address)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/e55291cc-740e-4579-9700-e038ed024add)
+
 
 
 
