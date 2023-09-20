@@ -51,6 +51,16 @@ After this, make sure to select the smallest drive. Which in this case was the M
 
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/02af20b8-1369-43ea-8b4c-1faebe3cebf7)
 
+* **Press F2 before doing anything at this screen**
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/b97b1c9f-30a4-47b0-bc5a-39d25dee6509)
+
+* From the "Configure Management Network" ---> "Network Adapter" you can set the adapter to whatever interface you have connected. (In our case it was vmnic1)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/9d74608b-7f4e-495f-8da5-01ea7cc43f37)
+
+* Next go to "IPv4 Configuration" and input your IP info. In my case this was `192.168.7.19` with a /24 subnet and a gateway of `192.168.7.250`
+
 
 
 
