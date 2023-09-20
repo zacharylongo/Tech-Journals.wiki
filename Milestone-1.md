@@ -113,5 +113,70 @@ After this, make sure to select the smallest drive. Which in this case was the M
 
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/fe145f1d-2164-43c6-8222-bcc434be4992)
 
+* After this is complete, go to the "Virtual Machines" tab and select your newly created device. While there, go to "edit' and apply the pfSense iso, save, and reboot the machine...
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/c30abf2e-a100-4799-acf6-f3d39a9eafad)
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/3576d0a8-d1e1-4f29-b44e-19387fc7174d)
+
+* Accept and install. Making sure to set "Auto (UFS)" and "Entire Disk"
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/0c757575-707b-48b3-85e4-833be1dd287e)
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/0a922628-aee7-4b62-badc-2918f983f09a)
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/ffa41f49-f6c8-4e17-85b3-348c2d2a3dcb)
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/21440ed1-1fdc-410e-970f-17e7f8d0a341)
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/c3533603-bcae-448c-98f1-3981b8756ff6)
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/ee1f99aa-8390-49a2-bca7-9bac982745d4)
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/295bbf5e-2421-449a-b370-527502d8b435)
+
+* Now reboot. After the reboot finishes, set the WAN interfaces and LAN interfaces.
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/212eef55-b986-4aa8-87a3-db3c5fc8c512)
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/d5b53cbd-34be-4551-830d-e178a10aa104)
+
+* When the following options appear, choose "2" to configure your interfaces using your assigned IP addresses.
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/b22fc0a7-6e99-4dd6-9c34-65a2a0105946)
+
+* _Optional:_ Ping google.com to verify connection and DNS.
+
+## Xubuntu
+
+* Using the same process as before, create a new virtual machine. (This time with some beefier stats and using the Xubuntu ISO.)
+* After opening the VM's remote console via ESXI, you should get a menu like this: 
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/8ddaf1eb-04e7-48db-a928-cf864218898f)
+
+*Utilize minimal installation:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/b8f264f8-6d37-484d-b445-5a69b0f914b1)
+
+* Make sure to select "Erase disk and install Xubuntu" saying yes to all prompts. This should start your install!
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/963e9d98-dc19-447f-aaa1-1fce294bd2c8)
+
+* Now, restart your new box. When the restart is done, you should see the default xubuntu login portal appear!
+
+* As always, go to "advanced network settings" and begin configuring your device to your designated addresses.
+
+* When this is done (correctly), you should be able to navigate to your PfSense main page (mine was at `10.0.17.2`)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/e8751356-dd39-4bd2-87ea-e3dc098ef095)
+
+* Login using your default credentials and start using the pfSense wizard:
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/e9c5b920-0459-4c7a-a6f8-c38efa79316a)
+
+* Feel free to use 1.1.1.1 as a DNS for now. This will likely be changed later.
+
+* The only changes you will make are unchecking the box labeled "Block RF1918 Private Networks" and check "Block bogon networks" if they aren't set that way already.
+
+* Assuming you've set an admin password and followed instructions thus far, you should get a completion notice like this:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/84325e74-3987-42d0-8eb7-3cc67828efcb)
+
+* Our final step is to go into ESXI and create snapshots for all of our boxes. This ensures that if we run into problems later we have a stable point to fall back on. This can be done by clicking "Take a snapshot" and saving it as an appropriate name. For my case, I named it "Base".
+
+
+
+
+
+
 
 
