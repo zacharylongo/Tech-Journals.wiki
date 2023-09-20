@@ -24,5 +24,11 @@ Next, I navigated to "Remote Control" and clicked the "ikVM/HTML5" tab
 
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/2345815b-fbbc-43e2-8790-821354047120)
 
+This should cause a pop-up. After restarting the server with the "Power Control" option you should be able to press f11 to get the following boot menu:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/abb81fd1-49e5-4be7-b6d8-825772ee2c6c)
+
+* _When this appears make sure to select General UDisk5.00"_
+* _After this, select the ESXI installer to get the ball rolling_
 
 
