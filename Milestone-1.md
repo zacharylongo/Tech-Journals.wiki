@@ -94,8 +94,24 @@ After this, make sure to select the smallest drive. Which in this case was the M
 
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/b643fee7-46de-4178-be6e-be5fbf47b371)
 
+* Next, go to port groups and click "Add port group"
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/fef80943-26b8-4747-8ddb-9e692f3585f9)
+
+* Virtual Switch after creation:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/91e3a527-209e-432c-8050-b9350b447ab4)
+
+## GW01 Setup
+
+* Navigate to "Virtual Machines" then to "Create/Register VM". Copy the following configuration (Making sure to Thin Provision your disk, which I forgot to include in my screenshots)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/0c16ce73-283e-41a0-b303-3c6fbfcb3f6c)
 
 
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/5bfb4639-685d-4958-8a40-04946fdd50f2)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/fe145f1d-2164-43c6-8222-bcc434be4992)
 
 
 
