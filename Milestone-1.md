@@ -72,6 +72,29 @@ After this, make sure to select the smallest drive. Which in this case was the M
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/e55291cc-740e-4579-9700-e038ed024add)
 
 
+## Datastore and Virtual Switching:
+
+* In "Storage" select the "Devices" tab and select a space drive (the larger one we didn't select earlier). Use the "Actions" tab and clear the partition table.
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/fa8ef6a3-794d-4407-9330-adc0aa8d8cd0)
+
+
+* Next, navigate to "Datastores", press "New datastore" and utilize the following configuration when you get to it:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/bca27071-a3a5-4ee5-a7bb-f9d67c0a5de7)
+
+* Make sure to select the erase data option on the drive before completion.
+
+* Navigate to the "Datastore browser". Upload the required ISOs to an "ISOs" folder on datastore2. 
+
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/5de950ae-b6c3-4ef5-b724-f7350e6cfb73)
+
+* After this is done, navigate to "Networking" ----> "Virtual Switches" ----> "Add standard virtual switch" and fill in the info it asks for.
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/b643fee7-46de-4178-be6e-be5fbf47b371)
+
+
 
 
 
