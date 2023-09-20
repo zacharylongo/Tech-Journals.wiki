@@ -30,5 +30,29 @@ This should cause a pop-up. After restarting the server with the "Power Control"
 
 * _When this appears make sure to select General UDisk5.00"_
 * _After this, select the ESXI installer to get the ball rolling_
+ 
+After this, make sure to select the smallest drive. Which in this case was the MICRON 1300:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/97aeb82a-62ae-4e16-9d47-118c8e9f5973)
+
+
+* _Make sure to overwrite the prior VMFS datastore_ 
+
+* This can be done using the "Install ESXI, overwrite VMFS datastore option
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/91790f20-d9a2-4bd3-a5b6-0391efa43b15)
+
+* After pressing enter and establishing a root passwd (and then hitting enter again) the install should begin. When it's finished the following will pop-up:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/5c9fb717-23d6-4ac6-9e97-2de05823923c)
+ 
+* Next, I physically removed the USB with the boot onit and pressed F11. 
+* You must then select the drive which you installed ESXI on.
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/02af20b8-1369-43ea-8b4c-1faebe3cebf7)
+
+
+
+
 
 
