@@ -13,9 +13,9 @@ Use AD350 to assign DNS records for the following:
 Powershell commands (if you don't use the GUI)
 
 ```
-Add-DnsServerResourceRecordA -CreatePtr -Name "nested1" -ZoneName "oliver.local" -AllowUpdateAny -IPv4Address "10.0.17.20"
-Add-DnsServerResourceRecordA -CreatePtr -Name "nested2" -ZoneName "oliver.local" -AllowUpdateAny -IPv4Address "10.0.17.30"
-Add-DnsServerResourceRecordA -CreatePtr -Name "nested3" -ZoneName "oliver.local" -AllowUpdateAny -IPv4Address "10.0.17.40
+Add-DnsServerResourceRecordA -CreatePtr -Name "nested1" -ZoneName "zachary.longo.local" -AllowUpdateAny -IPv4Address "10.0.17.20"
+Add-DnsServerResourceRecordA -CreatePtr -Name "nested2" -ZoneName "zachary.longo.local" -AllowUpdateAny -IPv4Address "10.0.17.30"
+Add-DnsServerResourceRecordA -CreatePtr -Name "nested3" -ZoneName "zachary.longo.local" -AllowUpdateAny -IPv4Address "10.0.17.40
 
 ```
 
@@ -50,7 +50,7 @@ Do this (in order) for mgmt1, ad and vcenter. You should see what the boot order
 Install-WindowsFeature DHCP -IncludeManagementTools
 netsh dhcp add securitygroups
 Restart-Service dhcpserver
-Add-DHCPServerv4Scope -Name "oliver-scope" -StartRange 10.0.17.101 -EndRange 10.0.17.150 -SubnetMask 255.255.255.0 -State Active -LeaseDuration 1.00:00:00
+Add-DHCPServerv4Scope -Name "zach-scope" -StartRange 10.0.17.101 -EndRange 10.0.17.150 -SubnetMask 255.255.255.0 -State Active -LeaseDuration 1.00:00:00
 Set-DHCPServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain zachary.longo.local -DnsServer 10.0.17.4 -Router 10.0.17.2
 Add-DhcpServerInDC -DnsName "ad350-zach.zachary.longo.local" -IpAddress 10.0.17.4
 Restart-service dhcpserver
