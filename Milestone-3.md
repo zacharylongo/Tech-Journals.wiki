@@ -22,6 +22,7 @@ Add-DnsServerResourceRecordA -CreatePtr -Name "nested3" -ZoneName "zachary.longo
 ## Autostart
 
 Enable auto start for your VM's using the following drop-down:
+
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/c37fa4e2-5539-47bd-a51d-1b0590787f4a)
 
 Do this (in order) for mgmt1, ad and vcenter. You should see what the boot order next to the machines in Vsphere.
