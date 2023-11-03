@@ -1,10 +1,12 @@
-## Reflection (Code below)
+## Reflection 🖊️  (Code below)
 
 * In this milestone I had major difficulty as my python skills were severely lacking when first assigned; this is not the case now.
 
 * My second major pitfall was attempting to skip SSL verification. It took me around 2 hours to harken back to the provided instructions as I thought I could do it differently. In general this was the largest issue I had; with other minor issues (including missing VM's from the list and general syntax). 
 
 * Overall this was a massive learning experience in my journey of Python Automation 
+
+## Code 💻 
 
 
 
