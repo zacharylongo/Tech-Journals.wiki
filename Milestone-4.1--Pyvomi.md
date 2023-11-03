@@ -1,10 +1,11 @@
 ```
-import getpass
-from pyVim.connect import SmartConnect
-from pyVmomi import vim
-import ssl
+# Import Modules
+import getpass # USed to securely input Vcenter password
+from pyVim.connect import SmartConnect 
+from pyVmomi import vim # Imports the VMware vSphere API bindings
+import ssl # Imports SSL module
 
-def connect_to_vcenter(vcenter_host, username, password):
+def connect_to_vcenter(vcenter_host, username, password):  # Function to connect to the Vcenter Server
     try:
         s = ssl.SSLContext(ssl.PROTOCOL_TLSv1_2)
         s.verify_mode = ssl.CERT_NONE
@@ -13,7 +14,7 @@ def connect_to_vcenter(vcenter_host, username, password):
     except Exception as e:
         print(f"Error connecting to vCenter: {str(e)}")
         return None
-
+# Function to retrieve names of all virtual machines in vCenter
 def get_all_vm_names(si):
     vm_names = []
     if si is not None:
@@ -26,11 +27,11 @@ def get_all_vm_names(si):
         view.Destroy()
 
     return vm_names
-
+# Function to allow the user to select a virtual machine from the list
 def select_vm_to_view_info(vm_names):
     print("Available VMs:")
     for i, vm_name in enumerate(vm_names, 1):
-        print(f"{i}. {vm_name}")
+        print(f"{i}. {vm_name}") # Display a nmbered list of available VM's
 
     while True:
         try:
@@ -41,7 +42,7 @@ def select_vm_to_view_info(vm_names):
                 print("Invalid choice. Please select a valid number.")
         except ValueError:
             print("Invalid input. Please enter a number.")
-
+# Function to retrieve information about selected virtual machine by name
 def get_vm_info_by_name(si, vm_name):
     vm_info = []
     if si is not None:
@@ -61,7 +62,7 @@ def get_vm_info_by_name(si, vm_name):
         view.Destroy()
 
     return vm_info
-
+# Main function to execute code
 def main():
     vcenter_host = "vcenter.zachary.longo.local"  # Updated hostname
     username = "zach-adm"
