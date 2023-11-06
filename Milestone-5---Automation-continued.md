@@ -8,6 +8,16 @@ Includes functions to:
 * Power on / off  a VM
 * Change a VM's network adapter
 
+## Reflection
+
+* This lab took an excruciating amount of time to complete due to my infamiliarity with Python 
+
+* Many times I properly created a function but forgot to ask for input or display that a function complied correctly and did its expected task
+
+* I accidentally deleted my "save snapshot" function and forgot how I created it. It was functional.
+
+* Overall this lab was extremely beneficial to my understanding of python scripting and the effectiveness of my use of VScode.
+
 ### Code (with annotations):
 ```
 # Import Modules
