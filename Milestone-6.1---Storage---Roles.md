@@ -8,3 +8,8 @@
 
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/78c54b44-86ef-42e8-81f1-907071016195)
 
+* _Remember to click add in the next step_
+
+* _Do not use Kerberos authentication_
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/9ef7a3f2-e966-4cdf-90c9-c49b9fc70431)
