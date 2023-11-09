@@ -77,3 +77,25 @@ Add-ADGroupMember -Identity "sys350-power-user" -Members alice
 Add-ADGroupMember -Identity "sys350-restricted-user" -Members $restricted
 
 ```
+* On your newly created "Alice" folder, click the add permission tab:
+
+[image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/61c7c91a-acb3-41f8-a392-05ab35fc2888)
+
+***
+* Make sure to correctly input your domain *
+
+***
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/0f8cb554-7434-4480-a15d-18330f7b3566)
+
+* After this, move a VM into the folder. You should be able to login as Alice.
+
+* Create a shared-vms folder if you haven't already (Using the same config as before)  Drop a VM in the aforementioned folder.
+
+* Bob should not be able to take snapshots as he is a restricted user.
+
+***
+
+
+
+
+
