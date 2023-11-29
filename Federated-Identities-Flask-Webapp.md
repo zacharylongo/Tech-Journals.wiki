@@ -6,7 +6,7 @@ import os
 app = Flask(__name__)
 
 # Retrieving OAuth information from a JSON file
-with open("/home/olivermustoe/oauthlab/cred.json", "r") as credsfile:
+with open("/home/zachoauthlab/cred.json", "r") as credsfile:
     creds = json.loads(credsfile.read())
 
 client_id = creds["client_id"]
