@@ -9,7 +9,7 @@
 * [[SYS320-F22]]
 * [[NET330-F22]]
 * [[SEC350-S22]]
-* [[SEC335 F23 (Previously SEC335-01 -> SEC335]]
+* [[SEC335-F23]]
 * [[SYS350-F23]]
 * [[SYS440-F23]]
 ## Subject "Cheat Sheets"
