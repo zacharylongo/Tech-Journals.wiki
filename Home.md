@@ -9,7 +9,7 @@
 * [[SYS320-F22]]
 * [[NET330-F22]]
 * [[SEC350-S22]]
-* [[SEC335-F23]]
+* [SEC335-F23](https://github.com/zacharylongo/Tech-Journals/wiki/SEC335%E2%80%90F23)
 * [[SYS350-F23]]
 * [[SYS440-F23]]
 ## Subject "Cheat Sheets"
