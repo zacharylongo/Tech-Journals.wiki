@@ -26,9 +26,9 @@ This Lab was broken down into 3 Portions (+ a reflection)
 
 * To start I installed the following:
 
-`sudo apt update -y
+```sudo apt update -y
 sudo apt install python3-pip build-essential libffi-dev python3-dev python3-setuptools libssl-dev -y
 sudo apt install python3.10-venv -y
-pip3 install virtualenvwrapper`
+pip3 install virtualenvwrapper```
 
 
