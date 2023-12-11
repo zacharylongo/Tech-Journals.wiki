@@ -1,4 +1,4 @@
-# Zachary Longo's Tech Journal
+# Zachary Longo's Tech Journal 📝
 
 Hi there!
 
