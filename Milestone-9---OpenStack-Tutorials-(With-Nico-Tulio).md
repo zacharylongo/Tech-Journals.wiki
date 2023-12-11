@@ -39,6 +39,20 @@ so that mo=microstack.openstack as opposed to typing out the command in its enti
 
 ## [Tutorial #6](https://ubuntu.com/tutorials/use-the-concept-of-domains-roles-users-and-groups-to-manage-identities#1-overview)
 
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/b79e761e-5761-4650-a1ab-4c5aeaa5e7d3)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/868688f3-8e2a-4390-86aa-297d7e0ec546)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/651fac2c-f470-4fdc-b4bb-a32574189b16)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/520bba03-00a4-44fb-bfaa-47a5d9e88cda)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/ef889e4c-8943-4b3e-aa86-dd65e95356bb)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/3162615b-862b-4973-8f9c-5785c4f5405c)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/5a5d5a66-9e3e-4bd2-88c3-a698bb62163d)
+
 ## [Tutorial #7](https://ubuntu.com/tutorials/enable-multi-tenancy-and-manage-global-and-tenant-resources#1-overview)
 
 ## [Tutorial #8](https://ubuntu.com/tutorials/learn-how-openstack-manages-various-virtual-network-resources#1-overview)
