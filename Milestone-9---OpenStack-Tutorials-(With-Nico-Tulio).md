@@ -55,8 +55,19 @@ so that mo=microstack.openstack as opposed to typing out the command in its enti
 
 ## [Tutorial #7](https://ubuntu.com/tutorials/enable-multi-tenancy-and-manage-global-and-tenant-resources#1-overview)
 
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/5d4c584d-a08e-4ffb-9fac-4b047fb77c94)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/cb9043ad-f290-4542-92c7-bf76a0e23ec1)
+
 ## [Tutorial #8](https://ubuntu.com/tutorials/learn-how-openstack-manages-various-virtual-network-resources#1-overview)
 
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/a4aefd4c-27d6-4ff0-bf2a-1f73c11af737)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/9e1d6a19-2a45-4d7e-8380-6c11edf1a0a2)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/f3517f30-2a76-45fe-8e51-be25348282da)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/8abeca15-f970-4405-a9ea-af52b12dd94c)
 
 ## [Tutorial #9](https://ubuntu.com/tutorials/launch-and-terminate-cloud-instances#1-overview)
 
