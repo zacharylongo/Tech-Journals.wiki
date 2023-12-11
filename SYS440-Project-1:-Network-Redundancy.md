@@ -1,6 +1,6 @@
 ## Base Configurations: Xubuntu-WAN and LAN
 
-[Vyos Configs](https://github.com/zacharylongo/Tech-Journals/blob/main/Vyos%20Configs.)
+
 
 ### Set Hostname / Initial User creation:
 
