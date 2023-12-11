@@ -1,9 +1,11 @@
 The steps for this lab are in-line with the tutorials located [here](https://ubuntu.com/openstack/tutorials)
 
-* In this journal we started on tutorial #3 of OpenStack's tutorials. We downloaded and configured all prequisites in the prior lab (OpenStack Deploy)
+* In this journal we started on Tutorial #3 of OpenStack's tutorials. We downloaded and configured all prequisites in the prior lab (OpenStack Deploy)
 
  * Starting with microstack.openstack, we created an alias 
 so that mo=microstack.openstack as opposed to typing out the command in its entirety (Extremely tediuous)
+
+[Tutorial #3](https://ubuntu.com/tutorials/learn-about-openstack-services-and-their-functions#1-overview)
 
 ## 
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/5add0a3a-f5d3-4ae2-90fe-fac36daa8d06)
@@ -19,65 +21,25 @@ so that mo=microstack.openstack as opposed to typing out the command in its enti
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/752af7b7-e0a1-444f-a961-64c16ed7ba16)
 
 
+[Tutorial #4](https://ubuntu.com/tutorials/navigate-through-the-openstack-dashboard-menu#1-overview)
+
+
+
+[Tutorial #5](https://ubuntu.com/tutorials/manage-instance-templates-including-images-and-flavors#1-overview)
+
+[Tutorial #6](https://ubuntu.com/tutorials/use-the-concept-of-domains-roles-users-and-groups-to-manage-identities#1-overview)
+
+[Tutorial #7](https://ubuntu.com/tutorials/enable-multi-tenancy-and-manage-global-and-tenant-resources#1-overview)
+
+[Tutorial #8](https://ubuntu.com/tutorials/learn-how-openstack-manages-various-virtual-network-resources#1-overview)
+
+
+[Tutorial #9](https://ubuntu.com/tutorials/launch-and-terminate-cloud-instances#1-overview)
 
 
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Tutorial #4
-
-
-
-
-
-Tutorial #5
-
-https://ubuntu.com/tutorials/manage-instance-templates-including-images-and-flavors#2-manage-images 
-
-
-
-
-
-
-Tutorial #6
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Tutorial #7
-
-
-
-
-
-Tutorial #8
 
 
 
