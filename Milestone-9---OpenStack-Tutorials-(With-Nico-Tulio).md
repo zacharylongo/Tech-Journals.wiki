@@ -5,9 +5,9 @@ The steps for this lab are in-line with the tutorials located [here](https://ubu
  * Starting with microstack.openstack, we created an alias 
 so that mo=microstack.openstack as opposed to typing out the command in its entirety (Extremely tediuous)
 
-##[Tutorial #3](https://ubuntu.com/tutorials/learn-about-openstack-services-and-their-functions#1-overview)
+[Tutorial #3](https://ubuntu.com/tutorials/learn-about-openstack-services-and-their-functions#1-overview)
 
-## 
+
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/5add0a3a-f5d3-4ae2-90fe-fac36daa8d06)
 
 
@@ -21,7 +21,7 @@ so that mo=microstack.openstack as opposed to typing out the command in its enti
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/752af7b7-e0a1-444f-a961-64c16ed7ba16)
 
 
-##[Tutorial #4](https://ubuntu.com/tutorials/navigate-through-the-openstack-dashboard-menu#1-overview)
+# [Tutorial #4](https://ubuntu.com/tutorials/navigate-through-the-openstack-dashboard-menu#1-overview)
 
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/40adf07d-70f9-4b7c-961c-6d4a286e06a3)
 
