@@ -1,4 +1,9 @@
-# Zach's Tech Journal
+# Zachary Longo's Tech Journal
+
+Hi there!
+
+This is my tech journal where I've stored all of my Lab Documentation during my time at Champlain College! Entries are organized by course and assignment name with additional tabs at the bottom related to individual subject knowledge I've picked up along the way.
+
 ## Course Journal
 * [[NET150-S21]]
 * [[SYS140-S21]]
