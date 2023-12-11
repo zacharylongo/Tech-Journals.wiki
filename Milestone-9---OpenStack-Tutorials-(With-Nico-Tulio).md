@@ -23,6 +23,7 @@ so that mo=microstack.openstack as opposed to typing out the command in its enti
 
 [Tutorial #4](https://ubuntu.com/tutorials/navigate-through-the-openstack-dashboard-menu#1-overview)
 
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/40adf07d-70f9-4b7c-961c-6d4a286e06a3)
 
 
 [Tutorial #5](https://ubuntu.com/tutorials/manage-instance-templates-including-images-and-flavors#1-overview)
