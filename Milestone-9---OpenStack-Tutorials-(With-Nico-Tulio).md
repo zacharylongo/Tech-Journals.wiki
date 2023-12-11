@@ -25,8 +25,17 @@ so that mo=microstack.openstack as opposed to typing out the command in its enti
 
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/40adf07d-70f9-4b7c-961c-6d4a286e06a3)
 
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/950dfeb1-c12f-4265-878c-d93a8beae8f0)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/2a591bae-2084-40e2-90fe-c6b951848010)
 
 [Tutorial #5](https://ubuntu.com/tutorials/manage-instance-templates-including-images-and-flavors#1-overview)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/86dedcf7-7982-4d1e-a4fe-6ff9d38d4759)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/eecb254e-6fc1-4a68-9210-fd01eb313988)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/39eaffd5-c976-4913-aacb-6b1af6738e3b)
 
 [Tutorial #6](https://ubuntu.com/tutorials/use-the-concept-of-domains-roles-users-and-groups-to-manage-identities#1-overview)
 
