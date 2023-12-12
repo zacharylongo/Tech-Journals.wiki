@@ -71,6 +71,9 @@ so that mo=microstack.openstack as opposed to typing out the command in its enti
 
 ## [Tutorial #9: Instances](https://ubuntu.com/tutorials/launch-and-terminate-cloud-instances#1-overview)
 
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/8d90e659-2f58-433e-9f91-cbcf598afa7e)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/c10fa5a1-6cf2-4f19-8f5a-4be6618ae0c8)
 
 
 
