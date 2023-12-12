@@ -5,7 +5,7 @@ The steps for this lab are in-line with the tutorials located [here](https://ubu
  * Starting with microstack.openstack, we created an alias 
 so that mo=microstack.openstack as opposed to typing out the command in its entirety (Extremely tediuous)
 
-## [Tutorial #3](https://ubuntu.com/tutorials/learn-about-openstack-services-and-their-functions#1-overview)
+## [Tutorial #3: Services](https://ubuntu.com/tutorials/learn-about-openstack-services-and-their-functions#1-overview)
 
 
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/5add0a3a-f5d3-4ae2-90fe-fac36daa8d06)
@@ -21,7 +21,7 @@ so that mo=microstack.openstack as opposed to typing out the command in its enti
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/752af7b7-e0a1-444f-a961-64c16ed7ba16)
 
 
-## [Tutorial #4](https://ubuntu.com/tutorials/navigate-through-the-openstack-dashboard-menu#1-overview)
+## [Tutorial #4: Dashboard](https://ubuntu.com/tutorials/navigate-through-the-openstack-dashboard-menu#1-overview)
 
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/40adf07d-70f9-4b7c-961c-6d4a286e06a3)
 
@@ -29,7 +29,7 @@ so that mo=microstack.openstack as opposed to typing out the command in its enti
 
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/2a591bae-2084-40e2-90fe-c6b951848010)
 
-## [Tutorial #5](https://ubuntu.com/tutorials/manage-instance-templates-including-images-and-flavors#1-overview)
+## [Tutorial #5: Templates](https://ubuntu.com/tutorials/manage-instance-templates-including-images-and-flavors#1-overview)
 
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/86dedcf7-7982-4d1e-a4fe-6ff9d38d4759)
 
@@ -37,7 +37,7 @@ so that mo=microstack.openstack as opposed to typing out the command in its enti
 
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/39eaffd5-c976-4913-aacb-6b1af6738e3b)
 
-## [Tutorial #6](https://ubuntu.com/tutorials/use-the-concept-of-domains-roles-users-and-groups-to-manage-identities#1-overview)
+## [Tutorial #6: Identites](https://ubuntu.com/tutorials/use-the-concept-of-domains-roles-users-and-groups-to-manage-identities#1-overview)
 
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/b79e761e-5761-4650-a1ab-4c5aeaa5e7d3)
 
@@ -53,13 +53,13 @@ so that mo=microstack.openstack as opposed to typing out the command in its enti
 
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/5a5d5a66-9e3e-4bd2-88c3-a698bb62163d)
 
-## [Tutorial #7](https://ubuntu.com/tutorials/enable-multi-tenancy-and-manage-global-and-tenant-resources#1-overview)
+## [Tutorial #7: Multi-tenancy](https://ubuntu.com/tutorials/enable-multi-tenancy-and-manage-global-and-tenant-resources#1-overview)
 
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/5d4c584d-a08e-4ffb-9fac-4b047fb77c94)
 
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/cb9043ad-f290-4542-92c7-bf76a0e23ec1)
 
-## [Tutorial #8](https://ubuntu.com/tutorials/learn-how-openstack-manages-various-virtual-network-resources#1-overview)
+## [Tutorial #8: Network](https://ubuntu.com/tutorials/learn-how-openstack-manages-various-virtual-network-resources#1-overview)
 
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/a4aefd4c-27d6-4ff0-bf2a-1f73c11af737)
 
@@ -69,7 +69,7 @@ so that mo=microstack.openstack as opposed to typing out the command in its enti
 
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/8abeca15-f970-4405-a9ea-af52b12dd94c)
 
-## [Tutorial #9](https://ubuntu.com/tutorials/launch-and-terminate-cloud-instances#1-overview)
+## [Tutorial #9: Instances](https://ubuntu.com/tutorials/launch-and-terminate-cloud-instances#1-overview)
 
 
 
