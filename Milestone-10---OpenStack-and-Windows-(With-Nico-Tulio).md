@@ -1,4 +1,4 @@
-This journal details our process in completing deliverables involved with SYS-350 Milestone 10.
+* This journal details our process in completing deliverables involved with SYS-350 Milestone 10.
 
 ## Setting up QEMU KVM
 
@@ -25,4 +25,41 @@ wget https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/stable-vir
 wget http://192.168.7.240/isos/SERVER_19_x64_FA23.iso
 
 ```
+
+Creating the new VM (Using "File" --> "New Virtual Machine")
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/16bd5aae-bc56-4e97-890c-70d8ffc4ed01)
+
+Local Install Media (then pressed forward, which means next)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/5c3bb427-d0c3-4790-a40c-4710df968c0d)
+
+Clicked "Browse Local" to get to the following Menu
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/afa5deaa-ba77-4325-a800-134a0630a65a)
+
+Select your new Server ISO and press forward to get to this page:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/f9955eae-d812-4e02-8584-1bd33c278cd9)
+
+* _If there is a permissions error notification, click yes to correct it._
+
+Used the following settings:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/04523c55-607d-42a3-951d-3adc10d60808)
+
+Selected "Select or create custom storage" ---> "Manage"
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/0017b01a-8089-4418-b024-89d6ff90aa6e)
+
+Selected Green arrow (Which says "Create New Volume" when hovered over)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/5f860d61-74d0-41f6-8198-b9eeb044ef91)
+
+ * In the "Create Storage Volume" menu, we named ours zullioserver2019.raw (using raw format from the dropdown)
+
+
+
+
+
 
