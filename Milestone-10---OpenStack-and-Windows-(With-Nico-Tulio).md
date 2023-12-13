@@ -129,3 +129,24 @@ Selected Green arrow (Which says "Create New Volume" when hovered over)
 .\chrome.msi
 
 ```
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/77345af2-0b14-4b56-bb9f-31d6060b9992)
+
+* We then utilized the following command to install Cloud Base:
+
+```
+(New-Object System.Net.WebClient).DownloadFile('https://cloudbase.it/downloads/CloudbaseInitSetup_Stable_x64.msi','cloud.msi')
+.\cloud.msi
+
+```
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/296eaf09-020e-4d14-a7b3-03d6d9b25f9a)
+
+* Clicked next for default settings
+
+* Using the dropdown, we selected COM1 as the serial port. We also checked the bottonm box "Run Cloudbase-init server as LocalSystem"
+
+* We had no issues after checking the box, however other student's mentioned some sort of issue with it.
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/e080e465-953b-4f7b-b803-08276b30305c)
+
+
