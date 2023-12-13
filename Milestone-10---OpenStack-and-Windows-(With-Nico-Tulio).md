@@ -58,6 +58,25 @@ Selected Green arrow (Which says "Create New Volume" when hovered over)
 
  * In the "Create Storage Volume" menu, we named ours zullioserver2019.raw (using raw format from the dropdown)
 
+ * When then went back to the menu, pressed "Finish" 
+
+ * We then made sure our storage volume was selected and click "Choose Volume"
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/c141fa16-da59-43b0-a985-0c5ead79bd66)
+
+* "Customize configuration before install"
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/c709216e-2ba2-46fe-9ae4-b695a309e82d)
+
+* Pointed cdrom 1 to our windows server. (Might need to use "Add Hardware button")
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/fbdd76d2-9324-4338-89d2-6773a58528d8)
+
+* Pressed "Add Hardware" --> "Storage" --> Made "Device type" "CDROM device" through the dropdown. We selected "Selec or create custom storage" and then "Manage"
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/9c8e0416-8a0e-44ab-8e21-f40dfdf5c3ae)
+
+"Browse Local"
 
 
 
