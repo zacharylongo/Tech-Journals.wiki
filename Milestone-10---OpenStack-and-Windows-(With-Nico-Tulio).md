@@ -76,9 +76,54 @@ Selected Green arrow (Which says "Create New Volume" when hovered over)
 
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/9c8e0416-8a0e-44ab-8e21-f40dfdf5c3ae)
 
-"Browse Local"
+* After this, we set the NIC under "Device model" 
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/402fed02-56b6-4d11-98cd-96c45634ca26)
+
+* In "SATA DISK" we used the dropdown again, making sure to click "Apply"
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/c562010e-fe48-45ad-98c1-5a46d4f78eeb)
+
+* We then clicked "Begin Installation". After which we chose to use the desktop experience and custom configure our boot.
+
+* When loaded drivers:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/3457e788-f914-4656-84fb-3469cd75b989)
+
+* We chose these 2019 drivers:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/fe847fd4-25e6-40e9-88e1-31c8e7bd7988)
+
+* We then continued normally through the rest of the install.
+
+* Once logged in for the first time, we opened the server configurator in powershell:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/e0d05d96-0415-457b-a894-d52160498112)
 
 
+* Set time/date
 
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/df279127-928a-45ce-9741-d620975cbbe1)
 
+* Typed in the following commands to ensure proper execution / connection:
 
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/2f9fd737-9e25-46c3-b54f-b309185b848b)
+
+* Enabled RDP:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/0aa707ae-8a6c-4032-897a-e6cc647a6f26)
+
+* After moving virtIO onto our machine we started the install:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/60af5a4c-1516-4675-a524-f2875c7c37a3)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/a47b92da-886b-425a-a562-bd2c4d0d39cb)
+
+* We then ran the following in an elevated powershell session in order to install chrome:
+
+```
+
+(New-Object System.Net.WebClient).DownloadFile('https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise64.msi','chrome.msi')
+.\chrome.msi
+
+```
