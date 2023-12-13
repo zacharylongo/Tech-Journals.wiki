@@ -103,6 +103,8 @@ Selected Green arrow (Which says "Create New Volume" when hovered over)
 
 * Set time/date
 
+* **UNDER OPTION 5 MAKE SURE TO SET UPPDATES TO MANUAL**
+
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/df279127-928a-45ce-9741-d620975cbbe1)
 
 * Typed in the following commands to ensure proper execution / connection:
