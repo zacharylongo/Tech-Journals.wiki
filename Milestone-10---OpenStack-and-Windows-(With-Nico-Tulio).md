@@ -214,3 +214,26 @@ openstack --insecure server create --flavor m1.medium --image zullio-windowsserv
 
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/229ecd02-af0e-4149-9391-0e03eb5533c8)
 
+* We then waited a significant portion of time for the VM to fully build.
+
+* We also made sure to associate the floating IP to the instance as follows:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/d771c68e-a489-4ebe-a6c1-0e7df67dd6d7)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/80e63161-e832-4dbf-8df2-204ade244bf4)
+
+* Opening up the instance console:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/6cec1237-78b5-464d-95fc-9830a9eef7eb)
+
+* We then set the box up as you would with any windows server '19 boot.
+
+* Going back to our Ubuntu box, we set up remmina: 
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/0f6e4b02-9964-4c10-a26d-9ee5bd40fb8d)
+
+* With that done, we produced our final deliverable!!!!!
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/5739600d-2692-4449-b7a8-4a18d539907b)
+
+
