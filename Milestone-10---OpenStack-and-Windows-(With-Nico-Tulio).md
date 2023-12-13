@@ -149,4 +149,68 @@ Selected Green arrow (Which says "Create New Volume" when hovered over)
 
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/e080e465-953b-4f7b-b803-08276b30305c)
 
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/349e3603-f6df-4049-bb4b-47f05cb557f6)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/6e9f5f7f-95b4-4b4e-92ff-12f0d5b081e1)
+
+Post install we ran the following:
+
+```
+
+source ~/openstack/bin/activate
+source ~/Downloads/zulliodomain_oadmin.sh
+
+```
+
+and ran the following:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/ca198d70-d9d7-4543-97b7-444368c6efef)
+
+* We then created a floating IP from external:
+
+```
+
+openstack --insecure floating ip create external
+
+```
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/94ba1f7b-97fc-450f-987f-c4aec95d2380)
+
+
+* Created security policy to allow SSH and RDP:
+
+```
+
+openstack --insecure security group create rdpallow
+openstack --insecure security group rule create --remote-ip 0.0.0.0/0 --dst-port 22:22 --protocol tcp --ingress rdpallow
+openstack --insecure security group rule create --remote-ip 0.0.0.0/0 --dst-port 3389:3389 --protocol tcp --ingress rdpallow
+
+```
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/5d83f5a5-085f-49ea-b82f-8a438b89a264)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/c2c65bd7-90f4-425f-ad7a-df4f1a89c69e)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/dd0916cc-39a4-4d6a-b456-04dacf30af37)
+
+* Generated a new keypair
+
+```
+
+openstack --insecure keypair create --private-key ./oadminkeypair.pem --type ssh oadminkeypair
+chmod 0400 oadminkeypair.pem
+
+```
+
+* Imported the image to openstack and created an instance:
+
+```
+openstack --insecure image create --disk-format raw --min-disk 20 --min-ram 4 --file ~/zullioserver2019.raw --private zullio-windowsserver2019-image
+openstack --insecure server create --flavor m1.medium --image zullio-windowsserver2019-image --network zullionetwork --key-name oadminkeypair --min 1 --max 1 --config-drive true zullio-windowsserver2019-vm
+
+```
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/4b010864-0273-4945-9097-94cb719e0d48)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/229ecd02-af0e-4149-9391-0e03eb5533c8)
 
