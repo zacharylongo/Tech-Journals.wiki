@@ -61,3 +61,6 @@
 
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/9683a824-15c4-4106-b676-6dee1b2e408a)
 
+## Post Install 
+
+* Said yes to discovery:
