@@ -159,3 +159,45 @@ My config. Make sure to click "apply"
 
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/af073d67-1d56-4cf9-8920-7fa3b5b669e6)
 
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/b4c8766d-b969-4343-9ac6-b5220e779d17)
+
+* Apply and Ok
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/5b03ece0-5cc9-461d-ab35-e24fe9a55fac)
+
+
+## Nat Switch
+
+* Repeating the same process as earlier (Through Virtual Switch Manager), Create a new internal switch
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/49a4ea42-6192-46cd-ae3f-8ab3fa5f2c14)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/a05950e3-b17b-4562-97c4-abcf581fa308)
+
+* Refresh Server Manager and select nat "IPv4 address assinged by DHCP...." under the vEthernet entry for "nat"
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/acf11b5f-ab7e-4111-af89-76afdf1c141e)
+
+* Back in network connections, select the following:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/94289e7e-b822-4f9e-a4c5-56856e1acd13)
+
+* IPV4 settings as we did earlier, Making sure to set and apply the appropriate addresses.
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/404ac15a-1bb1-4253-b1a8-144775ad4de0)
+
+## Windows Admin Center
+
+* Navigate to the install at https://aka.ms/WACDownload
+
+* Run the following to start it (or just find and click the .exe)
+
+```
+.\Downloads\WindowsAdminCenter2306.msi
+
+``
+
+
+
+
+
