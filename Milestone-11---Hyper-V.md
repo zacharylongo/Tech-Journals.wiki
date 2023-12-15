@@ -104,3 +104,26 @@ Powershell command to install chrome:
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/c1693a82-6003-467a-9ee9-348a0c4755e5)
 
 * I highly advise that you download chrome remote desktop. It can be found at ``` remotedesktop.google.com ```
+
+* Clicked the following boxes to add / install CRD:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/15eedc82-a7c1-491f-b175-e4f3161cf9e5)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/e3384619-da6b-4c28-a81e-44897cf7ab58)
+
+* Hit add extension
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/766f8504-8b50-4cd4-81f4-6811e9a561bd)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/769362a1-2c2e-41d2-8fda-8213b90ad22e)
+
+* The installer should be in your downloads folder. Click to install, this is all you need to do to get it working.
+
+## Hyper-V install
+
+* Installed Hyper-V with the following
+
+``` Install-WindowsFeature -Name Hyper-V -IncludeManagementTools -Restart ```
+
+
+
