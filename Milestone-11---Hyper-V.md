@@ -211,3 +211,91 @@ My config. Make sure to click "apply"
 
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/b1a2f5e0-5743-426c-8f7e-80692f926ec8)
 
+* Navigated to "https://super9" and logged in.
+
+* Navigate to Virtual machines. (settings icon, "extensions" , "Virtual machines and switches"
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/84487699-2508-44b9-9d9b-1f392f1dc1fe)
+
+* Go to all connections and select your box.
+
+* Navigate to the virtual machines tab:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/ae2b9da2-91d4-47fc-9533-0d1f56d6deeb)
+
+## Format an extra drive!
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/c0f05145-11ea-4715-8013-17346c7308a9)
+
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/60c54849-b996-4d87-b488-920020bff39d)
+
+
+* I changed mine to Z: for ease of remembrance
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/cc670ffe-1eaa-4b17-8b2a-7b3a2c9f6334)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/ebb35183-5177-4571-815e-a96cb686db49)
+
+* I made mine 75% of the drive and assigned Z
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/3a563517-273d-4697-a340-ce7c839288b8)
+
+# Attempting to create Windows 11
+
+* I encountered massive issues in this step. I would get alternating errors saying my system did not meet the standards for windows 11 AND that my drive was corrupted. (Neither were true and I had someone verify this) My steps seemed to work just fine for other environments, just not my own. Therefore I will include my commands!
+
+* Use admin shell
+
+* Creating folder structure
+
+```
+mkdir "Z:\ISO"
+mkdir "Z:\VM_FILES"
+(New-Object System.Net.WebClient).DownloadFile('http://192.168.7.241/isos/pfSense-CE-2.7.0-RELEASE-amd64.iso','F:\ISO\pfsense.iso')
+
+```
+
+* Created VM
+ 
+```
+
+New-VM -Name "fw-super9" -MemoryStartupBytes 2GB -Path "Z:\VM_FILES\fw-super9" -NewVHDPath "Z:\VM_FILES\fw-super10\fw-super9.vhdx" -NewVHDSizeBytes 16GB -Generation 2 -SwitchName "HyperV-WAN"
+
+ ```
+
+* Processor Count:
+
+```
+
+Set-VMProcessor "fw-super9" -Count 2
+
+```
+
+* Network adapter and its connection to switch:
+
+```
+
+Add-VMNetworkAdapter -VMName "fw-super9" -Name "LAN-INTERNAL"
+Connect-VMNetworkAdapter -VMName "fw-super9" -Name "LAN-INTERNAL" -SwitchName "LAN-INTERNAL"
+
+```
+* PF sense (Firewall) ISO to VM:
+
+```
+
+Add-VMDvdDrive -VMName "fw-super9" -Path "F:\ISO\pfsense.iso"
+
+```
+* Turning off Secure boot:
+
+* Dictating boot order:
+
+```
+
+Set-VMFirmware -VMName "fw-super9" -BootOrder $(Get-VMHardDiskDrive -VMName "fw-super9"), $(Get-VMDvdDrive -VMName "fw-super9")
+
+``
+
+
+
