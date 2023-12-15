@@ -64,3 +64,43 @@
 ## Post Install 
 
 * Said yes to discovery:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/620e00e6-03dd-41d7-98f1-10a127699ed9)
+
+* Opened Server Manager. Then went to Network and Adapter Settings:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/34817788-4276-4c73-830f-4f40eb7327df)
+
+* Went to Network Connections, then edited the properties of Ethernet 8:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/ecef15b1-903f-456c-a1c8-88281c58e459)
+
+* Selected IPV4 in the dropdown:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/236f17bd-9ccc-430f-8c08-abde406efa08)
+
+* Set my IP's and gateway accordingly (This will be different for you)
+
+* Pressed Ok to confirm.
+
+* Attempt a `ping google.com` to verify your connectivity
+
+* If successful, install google chrome (and then chrome remote desktop after)
+
+Powershell command to install chrome:
+
+```
+
+(New-Object System.Net.WebClient).DownloadFile('https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise64.msi','chrome.msi')
+.\chrome.msi
+
+```
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/af7226c1-7047-41f2-94cd-3b0c7ee690a4)
+
+
+*  Chrome should now appear in your search bar:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/c1693a82-6003-467a-9ee9-348a0c4755e5)
+
+* I highly advise that you download chrome remote desktop. It can be found at ``` remotedesktop.google.com ```
