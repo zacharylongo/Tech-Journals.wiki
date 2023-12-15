@@ -29,3 +29,35 @@
 * Booted from general UDisk 5.00
 
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/af2c3cc3-c7fa-44c3-a4c6-fa2cac30a222)
+
+* When windows is ready, this should appear:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/aa623210-791b-4c52-9a8d-87b2ddc2e802)
+
+* Went through the install normally,  making sure to select the 2019 desktop experience.
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/ed64e3c5-02aa-4892-9aac-04d9c292ae80)
+
+
+* Did custom install: 
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/9c691d1f-b027-4a8b-81df-b70da2422066)
+
+
+* Deleted old drive partitions. (This could be done by highlighting each partition and selecting delete)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/60bed227-2464-4aa3-a51e-972f05daccb7)
+
+* Installed windows on Drive 1
+
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/f6dc6e37-2a3f-4ad1-8c23-06a5d6a2b2f2)
+
+* Configured credentials. (Save them)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/813b3590-c48c-4ce6-846e-64e7570c72db)
+
+* With a CTRL-ALT-DELETE macro (Top of screen), we are now into our windows server 2019 box:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/9683a824-15c4-4106-b676-6dee1b2e408a)
+
