@@ -366,5 +366,40 @@ Proceed.
 
 * Say yes to "Configure IPV6 address LAN Interface via DHCP6"
 
+* No to enable DHCP server on LAN
 
+* Yes to configure LAN interface via DHCP6
 
+# Creating windows 11 VM 
+
+* As stated before, this did not work for me; but easily worked for my colleague who was also working on the assignment at the same time. Be careful to install things in the right directory and follow system standards. More details in submission doc.
+
+* On windows server download iso from: https://developer.microsoft.com/en-us/windows/downloads/virtual-machines/: (Select hyper-V gen 2 option)
+
+* Extract:
+
+```
+
+Add-Type -Assembly "System.IO.Compression.Filesystem"
+[System.IO.Compression.ZipFile]::ExtractToDirectory("C:\Users\Administrator\Downloads\WinDev2311Eval.HyperV.zip","Z:\VM_FILES\WinDev2311Eval")
+
+```
+
+* Extract Hardrive file from zip:
+
+```
+
+New-VM -Name "WinDev2311Eval" -MemoryStartupBytes 8GB -Path "Z:\VM_FILES\WinDev2311Eval" -VHDPath "Z:\VM_FILES\WinDev2311Eval\WinDev2311Eval.vhdx" -Generation 2 -SwitchName "LAN-INTERNAL"
+Set-VMProcessor "WinDev2311Eval" -Count 2
+
+```
+
+* Start the VM (where the problems began)
+
+```
+
+Start-VM "WinDev2311Eval"
+
+```
+
+* You should be able to access it through the connect tab as you did before.
