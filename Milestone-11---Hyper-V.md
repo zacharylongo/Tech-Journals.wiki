@@ -137,4 +137,25 @@ Powershell command to install chrome:
 
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/0aff96e6-5943-451c-ad6f-6bbee28b8b41)
 
+* Select "New Virtual Network Switch" and click Create new virtual switch while "external" is selected.
+
+* The following is my config:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/433b1e7a-80f5-4bc5-90c4-c3ed7ceb0e71)
+
+* This is ok:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/01369fc7-a5c1-40e5-8a52-772331dbd4b4)
+
+* Repeat the process, this time selecting internal:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/2a2ff147-1c03-45bf-9329-62f3299d9120)
+
+My config. Make sure to click "apply"
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/39fbf82e-9a61-41b7-bd19-8fe4b8c3f988)
+
+* Back in server manager, click remote desktop and enable it.
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/af073d67-1d56-4cf9-8920-7fa3b5b669e6)
 
