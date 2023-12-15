@@ -243,7 +243,7 @@ My config. Make sure to click "apply"
 
 # Attempting to create Windows 11
 
-* I encountered massive issues in this step. I would get alternating errors saying my system did not meet the standards for windows 11 AND that my drive was corrupted. (Neither were true and I had someone verify this) My steps seemed to work just fine for other environments, just not my own. Therefore I will include my commands!
+* I encountered massive issues when duplicating this step for windows 11 (not the firewall). I would get alternating errors saying my system did not meet the standards for windows 11 AND that my drive was corrupted. (Neither were true and I had someone verify this) My steps seemed to work just fine for other environments, just not my own. Therefore I will include my commands!
 
 * Use admin shell
 
@@ -289,13 +289,82 @@ Add-VMDvdDrive -VMName "fw-super9" -Path "F:\ISO\pfsense.iso"
 ```
 * Turning off Secure boot:
 
+```
+
+Set-VMFirmware -VMName "{VM_NAME}" -EnableSecureBoot Off
+
+```
+
 * Dictating boot order:
 
 ```
 
 Set-VMFirmware -VMName "fw-super9" -BootOrder $(Get-VMHardDiskDrive -VMName "fw-super9"), $(Get-VMDvdDrive -VMName "fw-super9")
 
-``
+```
+
+## FW Config
+
+* Start the VM by highlighting it and clicking "start" in hyper-v.
+
+* Right click it and hit "Connect" 
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/e16df993-6943-414d-b193-0c08cb324e26)
+
+* From here, follow defaults until the following:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/72087018-ebf5-4036-8ad3-f19a4ccda3af)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/19d64d6c-e361-4211-b954-d031caf0eff0)
+
+* Make sure to select GPT
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/874d2a2d-ed2c-4dac-a2d9-faf5e3186b06)
+
+* Commit
+
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/6796ea52-0952-43ce-8af6-3dd83f48b2c1)
+
+
+* When Setup begins:
+
+Say no to vlan setup
+
+Select hn0 as WAN
+
+Select hn1 as LAN
+
+Proceed.
+
+* Enter Option 2 then Option 1 and N to DHCP
+
+* Set IP
+
+* Subnet should be 24 bits
+
+* Set an appropriate Upstream gateway
+
+* It will be your default gateway
+
+* Skip IPV6 Setup.
+
+* Attempt to ping an outside website using the shell (Option 8)
+
+
+***
+
+* Select Option 2 to setup the LAN
+
+* Say no to DHCP
+
+* enter your address
+
+* 24 bits
+
+*  Skip Ipv4 upstream for LAN and WAN
+
+* Say yes to "Configure IPV6 address LAN Interface via DHCP6"
 
 
 
