@@ -195,9 +195,19 @@ My config. Make sure to click "apply"
 ```
 .\Downloads\WindowsAdminCenter2306.msi
 
-``
+```
 
 
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/81dc79e0-22b9-464b-888a-f714c111a837)
 
 
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/44d113d4-56ff-445f-99b7-96c45a100538)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/d567db23-5026-4a98-8078-ab815ec081d3)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/1d15ca1f-8023-49f5-a3d0-3a51a343b82a)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/6ad4d815-42ee-4ca5-ad51-80e83c416313)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/b1a2f5e0-5743-426c-8f7e-80692f926ec8)
 
