@@ -403,3 +403,26 @@ Start-VM "WinDev2311Eval"
 ```
 
 * You should be able to access it through the connect tab as you did before.
+
+## Alternate Steps
+
+* Instead, I did this with a windows 7 VM (Yeah I know)
+
+* Network the box as you would with anything else. Routing its default gateway through your new firewall,
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/a39a3fca-7f7a-41c5-a097-9c6f9a3e609e)
+
+
+##DHCP
+
+* From your newly created VM, navigate to 10.0.5.2 (our PFsense)
+
+* Configure it through the wizard (making sure to name your newly created domain)
+
+* Go to services and click "DHCP server" From there just fill in the fields.
+
+* **REMEMBER TO HIT SAVE OR YOU WILL LOSE PROGRESS**
+
+* Go back and set your adapter to DHCP <3
+
+
