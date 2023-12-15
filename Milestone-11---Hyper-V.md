@@ -125,5 +125,16 @@ Powershell command to install chrome:
 
 ``` Install-WindowsFeature -Name Hyper-V -IncludeManagementTools -Restart ```
 
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/5e367b43-819d-4dad-9f91-01bf6871833e)
+
+* After install, navigate to  Hyper-V using the bottom left search bar behind the windows button. 
+
+* Back in Powershell, set the hostname:
+
+``` Rename-Computer -NewName "Super9" -Restart ```
+
+* Once logged back in, go to Hyper-V. From there, select your new machine (Super 9 in my case), right click for the dropdown and click "Virtual Switch Manager"
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/0aff96e6-5943-451c-ad6f-6bbee28b8b41)
 
 
