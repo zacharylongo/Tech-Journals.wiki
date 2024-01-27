@@ -17,6 +17,7 @@ This is my tech journal where I've stored all of my Lab Documentation during my 
 * [SEC335-F23](https://github.com/zacharylongo/Tech-Journals/wiki/SEC335%E2%80%90F23)
 * [[SYS350-F23]]
 * [[SEC440-F23]]
+* [[NET/SEC/SYS480-S24]]
 ## Subject "Cheat Sheets"
 * [[Networking]]
 * [[System Administration]]
