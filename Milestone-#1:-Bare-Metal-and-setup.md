@@ -29,6 +29,7 @@ I selected my first disk as my second was having issues. Utilize the larger of t
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/86e9b1ec-bcfc-4eaa-bc74-2770804c574b)
 
 Install in progress:
+
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/103cbafe-9385-4d79-bf85-a1c0a3a0d3e0)
 
 After successful install I would press enter to reboot. After reboot, I hit F2 to login using my root password. Hitting F2 should bring you to this config menu:
@@ -39,7 +40,29 @@ Under "Configure Management Network" ---> "Network Adapters" I changed the selec
 
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/ce888c3f-8053-4b05-9105-aa0264266ba6)
 
+After this, I accessed IPv4 configuration and set my IP's. I made sure that my default gateway was the room gateway: 192.168.7.250.
 
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/80092a02-3750-410e-9dd3-8db7e053f3dd)
+
+Under the DNS configuration tab, I did the following. Which you should use your own hostname for.
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/b035f06d-fbcd-45d7-89a9-67301ca3f415)
+
+Under Custom DNS Suffixes:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/5fbb9f65-dc26-4dbf-a087-0291563fa12f)
+
+* This concludes the basic ESXI setup. Pressing esc allows you to exit which then prompts you to apply your new changes and restart the management network. _(Which you absolutely should do)_
+
+* Navigating to my ESXI (192.168.7.37), I logged in with my credentials defined earlier.
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/ae173210-9850-4006-b155-75cb48e44a1b)
+
+**Reflection:** While others seem to not have had issues with this portion, I certainly did. The last person to utilize my server did not properly delete the contents of their partitions causing massive delays in the installation process. Additionally, a USB labelled "ESXI8" actually had ESXI 7 on it, which meant I needed to begin the process anew. Overall, this was extremely simple and non-labor intensive and serves as a good intro into baseline hardware configuration for ESXI. The class took quite awhile to figure out correct IP's and remediate hardware issues, however with a new professor teaching the class for the first time, this was expected.
+
+# ISOS and Networking.
+
+*_Another note: I ended up installing all of the ISOS without the utilization of the jump server. It can be accessed at 192.168.3.120:8000_
 
  
 
