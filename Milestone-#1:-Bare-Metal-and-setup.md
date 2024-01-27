@@ -10,3 +10,36 @@ This page relays the content and steps of Milestone #1 of NET/SEC/SYS480 milesto
 
 * _As a note, installation steps will be largely the same for everyone, however depending on what this is hosted on, there will be variation. For instance, my original server was having issues during installation. This required the use of Rufus to format USB's and the use of GParted to clean/reformat partitions. This will likely not be the case for you, however these are items to consider._
 
+* DNS Server: 192.168.4.4 (and/or .5)
+
+* Hostname (Unique to you): "super27"
+
+My first step was to access IPMI (connected to 192.168.7.161) and logged in to a screen similar to the screenshot below. I logged in using user "ADMIN" (Others will have cncs-sysadmin) followed by their instructor provided password.
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/72c39982-39f2-4bb0-a4be-0abb9182ea3f)
+
+From the "Remote Control" tab I selected iKVM
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/01082099-9180-42a7-b8e5-7095b3dc15da)
+
+I then used the power control setting "Set power reset" to reboot. During the boot of supermicro two screens will appear, on the second screen, I pressed F11 to enter setup.
+
+I selected my first disk as my second was having issues. Utilize the larger of the two.
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/86e9b1ec-bcfc-4eaa-bc74-2770804c574b)
+
+Install in progress:
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/103cbafe-9385-4d79-bf85-a1c0a3a0d3e0)
+
+After successful install I would press enter to reboot. After reboot, I hit F2 to login using my root password. Hitting F2 should bring you to this config menu:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/0be72b25-9c79-4165-8025-8250c35dfe4b)
+
+Under "Configure Management Network" ---> "Network Adapters" I changed the selection to vmnic1 which was my connected cable.
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/ce888c3f-8053-4b05-9105-aa0264266ba6)
+
+
+
+ 
+
