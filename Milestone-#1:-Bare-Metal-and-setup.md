@@ -217,5 +217,90 @@ commit
 
 ```
 
+**Reflection:** Again, this was all review from past classes (Mainly SYS & SEC 350 where we've used VyOS) However this process really gives context to the setup of functioning virtual environments. The only key difference is that this process is not automated (Hmmmmm. I wonder what will happen in the following milestones....) Overall, great review of my prior knowledge that has further enhanced my comfort in such matters.
+
+# Xubuntu and proof
+
+Back in the "Virtual Machines" tab, we will now create our Xubuntu VM. _(Use the same storage that you did for the Firewall VM.)_
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/fb5fccaa-2bf5-4fde-a6e2-fe9cc98890af)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/4731a73d-e18c-4aff-b7c9-9d240cb8d095)
+
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/878870a8-53f8-4f76-925d-9d2f1170cb11)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/849491cd-a03e-435d-b399-8132d64c7bf4)
+
+After success, I accessed the console for the new VM in order to complete install.
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/fcf87d68-cc52-4e4d-9c06-2a417b1e8e0b)
+
+* I used the defaults! Until the following:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/8f9d1fdf-d905-469c-ab78-27f6fea7b88e)
+
+I then would make a user named "zach", make this unique and give it a "good" password. (Not p@ssw0rd....)
+
+I hit restart after the install completed:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/c15cd9f7-fdb2-4686-b775-bc8879711554)
+
+The next time you boot, you should see a login like this. (I forgot to take a screenshot, so here's what it would look like on one of the Champlain Xubuntu boxes you've likely been given at some point)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/091a19ea-065d-493f-9044-2cef18c219b8)
+
+First thing I did after logging in was run the following script provided by the instructor: (Go to the link if you'd like to see what it does 😄 )
+
+```
+sudo -i
+wget https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/ubuntu-desktop.sh
+chmod +x ubuntu-desktop.sh
+./ubuntu-desktop.sh
+
+```
+
+Cleaned my trail and shutdown for template creation:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/4568a351-699c-4696-9c36-cb1043218767)
+
+
+ Before template creation, change the following like I did on my last box.
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/1ef7df33-6a85-4005-b621-7c05bcc0a0f1)
+
+
+Under the "Actions" tab there will be an option to take a snapshot just like you did before:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/c5070736-c0ca-45c4-8f54-839c9983c6bc)
+
+Before booting, change the network adapter just like we did before:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/305cbb3c-d7e4-45b1-a439-8af76c2ab9f0)
+
+First thing after logging in, I created a new user:
+
+```
+
+adduser zach
+usermod -aG sudo zach
+
+```
+You should then restart the box and delete the first user you created. (Unless it was already secure rather than default)
+
+I then accessed network connections > wire connection 1 (on Xubuntu of course) and set the following:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/50f532dd-de7b-4bc5-a08b-0ae872a0c842)
+
+Right after this, I set the hostname with the following
+
+```
+sudo hostnamectl set-hostname xubuntu-wan
+
+```
+* **I was now ready to video my demo.**
+
+**Reflection:** Overall I had quite an easy time on this config. This process was easy, but extremely tedious; automation of this process is very necessary. This is a perfect experiment to teach the automation of VM creation in Vsphere and shows proper creation of templates (specifically changing network adapters and removing ISO's from the cd room.) As this course progresses, the core knowledge learned here will be quite important.
+
 
 
