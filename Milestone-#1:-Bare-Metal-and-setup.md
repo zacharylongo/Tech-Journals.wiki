@@ -76,5 +76,28 @@ After this, I would enable SSH under the actions tab.
 
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/73d4bf5c-0c57-4522-a76a-a81a3dc4bba0)
 
+Next, I used the "upload" button within the datastore browser to add over the Xubuntu and VyOS Iso's.
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/8a793aa4-ee36-4b7b-804e-ffea0536e8c2)
+
+Under the "Networking" tab on the sidebar ---> "Virtual Switches" I added a standard virtual switch named "480-WAN" (Making sure to remove the uplink)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/9e5492bd-9237-41d6-900a-7f6d5ee66953)
+
+Also under the "Networking" tab, I added a port group for the new virtual switch.
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/ab4297ec-7623-45fb-a7c9-ec752c42b3c0)
+
+After this, you should now be able to see the newly created item under "virtual switches"
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/dc392a02-5646-4b42-b8d5-e41c17341b1a)
+
+
+* **Reflection** These steps were extremely similar to the ones I've taken in SYS-350 Enterprise Virtualization. Overall this went smoothly and I encountered no massive errors. In general, a lot of the actions I used can be accessed via right click on the box/networking tabs; this is vastly more efficient.
+
+# 480-fw
+
+
+
 
 
