@@ -138,11 +138,84 @@ Follow along with VyOS, making sure to set your user/pass to something you will 
 
 After reboot, I utilized the following string of commands to remove hardware (MAC) addresses.
 
-`configure`
-`delete interfaces ethernet eth0 hw-id`
-`delete interfaces ethernet eth1 hw-id`
-`commit`
-`save`
+```
+configure
+delete interfaces ethernet eth0 hw-id
+delete interfaces ethernet eth1 hw-id
+commit
+save
+
+```
+Result of `show interfaces`
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/cbd4447a-4ae0-42ed-a0c6-3b70e5ec50f2)
+
+I then used the following commands to enable ssh and set eth0 to dhcp. (Make sure you are in configure mode. Type `conf` to enter it.)
+
+```
+
+configure
+set interfaces ethernet eth0 address dhcp
+set service ssh listen-address 0.0.0.0
+commit
+save
+
+```
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/cf396a4b-ffeb-4999-9003-6d9d49b59809)
+
+Finally, I used `exit` and `poweroff` to prep the VM for template creation.
+
+From the VM settings menu, I removed the ISO from the diskdrive by selecting "host device" under the CD/DCD drive 1 menu.
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/e241e65f-96cd-4247-84f5-0c3f2d6d945b)
+
+Then I right clicked the VM and created a screenshot named "base"
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/a98f3cb4-9bed-4d1c-a584-fd48f037d047)
+
+After successful template creation, I then changed the second network adapter to "480-WAN" (As created beforehand)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/5d7f748e-3bf8-47d0-a31e-c291549e4a1f)
+
+I'd then boot up, login, and do the following:
+
+```
+
+configure
+set system login user vyos authentication plaintext-password {SECURE_PASS}
+commit
+save
+
+```
+
+I then ran the following to define the IP's on both eth's with descriptions, gateway, dns, and NAT forwarding.
+
+```
+
+# Interface setup for eth0
+delete interfaces ethernet eth0 address dhcp
+set interfaces ethernet eth0 address 192.168.7.161/24
+set interfaces ethernet eth0 description CYBERLAB
+# Interface setup for eth1
+set interfaces ethernet eth1 address 10.0.17.2/24
+set interfaces ethernet eth0 description 480-WAN
+# Gateway and DNS setup
+set protocols static route 0.0.0.0/0 next-hop 192.168.7.250
+set system name-server 192.168.4.4
+set system name-server 192.168.4.5
+# DNS forwarding setup
+set service dns forwarding listen-address 10.0.17.2
+set service dns forwarding allow-from 10.0.17.0/24
+set service dns forwarding system
+# NAT forwarding setup
+set nat source rule 10 outbound-interface eth0
+set nat source rule 10 source address 10.0.17.0/24
+set nat source rule 10 translation address masquerade
+# Setting system hostname
+set system host-name 480-fw
+commit
+
+```
 
 
 
