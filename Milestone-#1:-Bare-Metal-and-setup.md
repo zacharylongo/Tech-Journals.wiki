@@ -120,4 +120,15 @@ I would also make sure to add a second network adapter in the customization menu
 
 * _Make sure to thin provision your storage. We do not want to waste space_
 
+I would then see the newly created VM and would power it on.
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/ce8a5cb5-73e1-4fef-a670-2f3a8563d600)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/10687cc0-808a-4375-a31f-aa5d580fa4db)
+
+* _Default creds should be vyos & vyos_
+
+After boot, I used the ```Install image```
+
+
 
