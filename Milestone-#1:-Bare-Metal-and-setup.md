@@ -128,7 +128,21 @@ I would then see the newly created VM and would power it on.
 
 * _Default creds should be vyos & vyos_
 
-After boot, I used the ```Install image```
+After boot, I used the ```Install image``` command
+
+I utilized all defaults except confirming the destruction of data.
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/5bd2797e-95a6-42ae-bf78-8444e5f40ae0)
+
+Follow along with VyOS, making sure to set your user/pass to something you will remember. Making sure to use ```reboot``` when finished.
+
+After reboot, I utilized the following string of commands to remove hardware (MAC) addresses.
+
+`configure`
+`delete interfaces ethernet eth0 hw-id`
+`delete interfaces ethernet eth1 hw-id`
+`commit`
+`save`
 
 
 
