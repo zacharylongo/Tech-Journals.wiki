@@ -97,7 +97,27 @@ After this, you should now be able to see the newly created item under "virtual 
 
 # 480-fw
 
+***
+
+From the "Virtual Machines" menu, I click "Create / Register VM" using the default creation type. I named the new view "480-fw" and set the following:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/e479ca4b-9376-4a2d-820e-91831c0c0d80)
+
+**IMPORTANT NOTE:** _It's recommended that you use the lowest common denominator in ESXI environments to ensure compatibility. This means choosing ESXI6/7 if those are present in your environment._
+
+I would then select datastore 1 as I only have one at the moment. I would highly suggest utilizing your second datastore.
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/b2f18f9b-0bba-4cec-bc40-251023ea4ad8)
+
+I would also make sure to add a second network adapter in the customization menu. My final settings were as follows:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/715016f8-049e-4383-b2a6-74d358dd9b30)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/ad8cd563-ed48-42ac-9cc7-45185dc5bb6f)
 
 
+**Note**
+
+* _Make sure to thin provision your storage. We do not want to waste space_
 
 
