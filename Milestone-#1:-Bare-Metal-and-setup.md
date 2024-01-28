@@ -60,9 +60,21 @@ Under Custom DNS Suffixes:
 
 **Reflection:** While others seem to not have had issues with this portion, I certainly did. The last person to utilize my server did not properly delete the contents of their partitions causing massive delays in the installation process. Additionally, a USB labelled "ESXI8" actually had ESXI 7 on it, which meant I needed to begin the process anew. Overall, this was extremely simple and non-labor intensive and serves as a good intro into baseline hardware configuration for ESXI. The class took quite awhile to figure out correct IP's and remediate hardware issues, however with a new professor teaching the class for the first time, this was expected.
 
-# ISOS and Networking.
+# ISOS and Networking
 
 *_Another note: I ended up installing all of the ISOS without the utilization of the jump server. It can be accessed at 192.168.3.120:8000_
 
- 
+ * The first thing I did was rename my data store to "datastore1-super27". This can be done by clicking the storage menu on the sidebar and right clicking the datastore you wish to rename.
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/436dc2a8-2344-43e3-b4b1-af09dcf06d16)
+
+On my newly created datastore, I would create an "isos" directory. From the same storage menu, open the datastore browser and select the create directory option.
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/ba673520-0e4c-4112-8654-2e6963fbede3)
+
+After this, I would enable SSH under the actions tab.
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/73d4bf5c-0c57-4522-a76a-a81a3dc4bba0)
+
+
 
