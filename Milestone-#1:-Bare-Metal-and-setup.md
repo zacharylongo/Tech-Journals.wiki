@@ -2,7 +2,7 @@ This page relays the content and steps of Milestone #1 of NET/SEC/SYS480 milesto
 
 ### Table of Contents:
 
-* Milestone #1: Bare Metal and setup
+* 
 * 
 
 ## **VM'S created**
