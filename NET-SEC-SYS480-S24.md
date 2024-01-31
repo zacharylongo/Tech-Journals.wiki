@@ -5,4 +5,4 @@
 ***
 
 
-* [[Lab #1: Bare Metal and setup]]
+* [[Milestone #1: Bare Metal and setup]]
