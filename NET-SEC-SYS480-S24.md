@@ -6,3 +6,7 @@
 
 
 * [[Milestone #1: Bare Metal and setup]]
+
+* [[Milestone #2: AD Setup]]
+
+* [[Milestone #3: Vsphere install]]
