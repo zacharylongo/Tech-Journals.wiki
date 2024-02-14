@@ -19,4 +19,9 @@ sudo apt install --assume-yes ./chrome-remote-desktop_current_amd64.deb
 
 <img width="1168" alt="image" src="https://github.com/zacharylongo/Tech-Journals/assets/71234688/9e21581f-646c-452a-9745-5aeb15532350">
 
+* You should now be able to access your box remotely with the ability to copy/paste.
+
+* _Make sure to close your IKVM/ESXI session on the desired box or CRD will not work properly._
+
+## Sysprep 
 
