@@ -47,3 +47,15 @@ My config for the new box:
 * Additionally, make sure to apply the new ISO to the CD/ROM drive so that the box boots off it. 
 
 * You should know this already, **THIN PROVISION YOUR BOX** under "storage" tab.
+
+Slam that power on Button:
+
+<img width="252" alt="image" src="https://github.com/zacharylongo/Tech-Journals/assets/71234688/1ea1dd48-b46f-4c30-b536-ed5360de7203">
+
+* Booting up the box you'll be met with an installation screen. Boot Normally.
+
+Select the following to install:
+
+<img width="434" alt="image" src="https://github.com/zacharylongo/Tech-Journals/assets/71234688/08e97eec-a3af-4379-b609-d32b4cc723d3">
+
+* Accept terms / defaults. Then select custom install and pick the drive you'd like windows to be installed onto. (I only have one so this didn't matter)
