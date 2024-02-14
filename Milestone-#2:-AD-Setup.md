@@ -44,5 +44,6 @@ My config for the new box:
 
 <img width="353" alt="image" src="https://github.com/zacharylongo/Tech-Journals/assets/71234688/56e9f0d1-c9fa-4ea9-a7b0-dbfd50cb17bf">
 
+* Additionally, make sure to apply the new ISO to the CD/ROM drive so that the box boots off it. 
 
-
+* You should know this already, **THIN PROVISION YOUR BOX** under "storage" tab.
