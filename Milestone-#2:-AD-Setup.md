@@ -23,7 +23,7 @@ sudo apt install --assume-yes ./chrome-remote-desktop_current_amd64.deb
 
 * _Make sure to close your IKVM/ESXI session on the desired box or CRD will not work properly._
 
-## Sysprep 
+## Sysprep "prep"
 
 First, under your host ---> Actions: Enable SSH 
 
@@ -59,3 +59,8 @@ Select the following to install:
 <img width="434" alt="image" src="https://github.com/zacharylongo/Tech-Journals/assets/71234688/08e97eec-a3af-4379-b609-d32b4cc723d3">
 
 * Accept terms / defaults. Then select custom install and pick the drive you'd like windows to be installed onto. (I only have one so this didn't matter)
+
+
+## Sysprep
+
+* After install, boot into the box as normal (Setting a password) and say "Yes" to network discovery.
