@@ -25,3 +25,24 @@ sudo apt install --assume-yes ./chrome-remote-desktop_current_amd64.deb
 
 ## Sysprep 
 
+First, under your host ---> Actions: Enable SSH 
+
+* _says "disable" because I've already enabled it._
+
+<img width="902" alt="image" src="https://github.com/zacharylongo/Tech-Journals/assets/71234688/7850a234-9ec3-4bd1-bb22-41c071cac272">
+
+Before trying to install your new VM (Windows server), you first need to get the ISO onto your machine. This is as simple as opening the Datastore browser in ESXI, selecting your "ISOS" folder (created last lab) and pressing "Upload".
+
+<img width="739" alt="image" src="https://github.com/zacharylongo/Tech-Journals/assets/71234688/e4538d5b-ba9c-4063-9256-22a25df58c2a">
+
+
+Using the newly uploaded ISO, create a new Virtual Machine by right clicking on the lefthand tool bar in ESXI.
+
+<img width="323" alt="image" src="https://github.com/zacharylongo/Tech-Journals/assets/71234688/30c21643-1c2b-47cb-8917-df2c1143ceff">
+
+My config for the new box:
+
+<img width="353" alt="image" src="https://github.com/zacharylongo/Tech-Journals/assets/71234688/56e9f0d1-c9fa-4ea9-a7b0-dbfd50cb17bf">
+
+
+
