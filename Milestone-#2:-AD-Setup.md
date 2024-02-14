@@ -144,3 +144,4 @@ Add-DhcpServerInDC -DnsName "dc1.zach.local" -IpAddress 10.0.17.4
 Restart-service dhcpserver
 
 ```
+* Finally, move to the "advanced network settings" on your Xubuntu Box. From here set your new DNS address and domain!
