@@ -75,3 +75,23 @@ Select the following to install:
 
 <img width="423" alt="image" src="https://github.com/zacharylongo/Tech-Journals/assets/71234688/ed8dbe61-4785-44ea-8d6e-3eca58a51053">
 
+* The downloader should be available in the "disk drive" section of file explorer on the new box. Open the installer and let it run.
+
+Now is the time to actually install the script provided by the course instructor:
+
+https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/windows/windows-prep.ps1 
+
+**(Use wget or another method to install)**
+
+Also make the following edits:
+
+<img width="440" alt="image" src="https://github.com/zacharylongo/Tech-Journals/assets/71234688/de369fdd-9109-4616-9618-7629b37fe56b">
+
+After this is complete, we need to make the script executable:
+
+```
+Unblock-File .\windows-prep.ps1
+Set-ExecutionPolicy RemoteSigned
+
+``
+* You can now run the script. After it has ran, restart the machine.
