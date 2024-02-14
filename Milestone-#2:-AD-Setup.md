@@ -92,6 +92,6 @@ After this is complete, we need to make the script executable:
 ```
 Unblock-File .\windows-prep.ps1
 Set-ExecutionPolicy RemoteSigned
+```
 
-``
 * You can now run the script. After it has ran, restart the machine.
