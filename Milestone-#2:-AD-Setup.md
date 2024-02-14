@@ -64,3 +64,5 @@ Select the following to install:
 ## Sysprep
 
 * After install, boot into the box as normal (Setting a password) and say "Yes" to network discovery.
+
+* Next, we need to change date/time, ip addresses (Static, DNS, DHCP Etc). This can be done using sconfig. (Open an administrator powershell session and type "sconfig"
