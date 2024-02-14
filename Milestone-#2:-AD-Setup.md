@@ -66,3 +66,12 @@ Select the following to install:
 * After install, boot into the box as normal (Setting a password) and say "Yes" to network discovery.
 
 * Next, we need to change date/time, ip addresses (Static, DNS, DHCP Etc). This can be done using sconfig. (Open an administrator powershell session and type "sconfig"
+
+* In the sconfig menu, use the options to set the proper date/time and disable automatic updates. After this, continually update the box until no more updates are available.
+
+<img width="467" alt="image" src="https://github.com/zacharylongo/Tech-Journals/assets/71234688/ab4d7a6f-523e-40c0-ab33-4f8e0e2b0eb8">
+
+* Next install VMware Tools under "Guest OS" tab after right clicking target VM. _(It's greyed out because I've already installed it)_
+
+<img width="423" alt="image" src="https://github.com/zacharylongo/Tech-Journals/assets/71234688/ed8dbe61-4785-44ea-8d6e-3eca58a51053">
+
