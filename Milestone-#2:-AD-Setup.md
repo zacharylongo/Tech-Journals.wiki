@@ -101,3 +101,46 @@ Set-ExecutionPolicy RemoteSigned
 
 * You can now run the script. After it has ran, restart the machine.
 
+If the restart is successful, shutoff the machine and unmount the ISO.
+
+<img width="551" alt="image" src="https://github.com/zacharylongo/Tech-Journals/assets/71234688/9117a9e2-8c92-46fa-84ac-f7045a4e8f90">
+
+* Create a snapshot as we've done prior.
+
+## Putting the "AD" in "AD setup". (Actually configuring the domain)
+
+In the settings for your newly created DC box, change its adapter to the WAN as opposed to the VM network
+
+* Also remember to return to the "sconfig" menu (type "sconfig" in powershell) and set appropriate addresses for the box and DNS. Also make sure to name your box.
+
+After proper config and sucessfull SSH from my CRD enabled box, I could then copy and paste the following to set up my domain.
+
+```
+
+Install-WindowsFeature -Name AD-Domain-Services -IncludeManagementTools
+Install-ADDSForest -DomainName “zach.local”
+account after creation)
+$password = Read-Host "Please enter a password for the zach-adm.longo user" -AsSecureString
+New-ADUser -Name zach-adm.longo -AccountPassword $password -Passwordneverexpires $true -Enabled $true
+Add-ADGroupMember -Identity "Domain Admins" -Members zach-adm.longo
+Add-ADGroupMember -Identity "Enterprise Admins" -Members zach-adm.longo
+
+Install-WindowsFeature DNS -IncludeManagementTools
+Add-DnsServerPrimaryZone -NetworkID 10.0.17.0/24 -ZoneFile “17.0.10.in-addr.arpa.dns”
+Add-DnsServerResourceRecordA -CreatePtr -Name "vcenter" -ZoneName "zach.local" -AllowUpdateAny -IPv4Address "10.0.17.3"
+Add-DnsServerResourceRecordA -CreatePtr -Name "480-fw" -ZoneName "zach.local" -AllowUpdateAny -IPv4Address "10.0.17.2"
+Add-DnsServerResourceRecordA -CreatePtr -Name "xubuntu-wan" -ZoneName "zacb.local" -AllowUpdateAny -IPv4Address "10.0.17.100"
+Add-DnsServerResourceRecordPtr -Name "4" -ZoneName “17.0.10.in-addr.arpa” -AllowUpdateAny -AgeRecord -PtrDomainName "dc1.zach.local."
+
+Install-WindowsFeature DHCP -IncludeManagementTools
+netsh dhcp add securitygroups
+Restart-Service dhcpserver
+Add-DHCPServerv4Scope -Name “zach-scope” -StartRange 10.0.17.101 -EndRange 10.0.17.150 -SubnetMask 255.255.255.0 -State Active
+
+Set-DHCPServerv4Scope -ScopeID 10.0.17.0 -Name “zach-scope” -State Active -LeaseDuration 1.00:00:00
+Set-DHCPServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain dc1.zach.local -DnsServer 10.0.17.4 -Router 10.0.17.2 # Rev edit: believe that -DnsDomain should be "zach.local" instead of "dc1.zach.local"!
+# Following must be run as the new adm user
+Add-DhcpServerInDC -DnsName "dc1.zach.local" -IpAddress 10.0.17.4
+Restart-service dhcpserver
+
+```
