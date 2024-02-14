@@ -60,6 +60,8 @@ Select the following to install:
 
 * Accept terms / defaults. Then select custom install and pick the drive you'd like windows to be installed onto. (I only have one so this didn't matter)
 
+<img width="473" alt="image" src="https://github.com/zacharylongo/Tech-Journals/assets/71234688/06bf1abe-eb07-4499-b030-7371631700e5">
+
 
 ## Sysprep
 
@@ -94,4 +96,8 @@ Unblock-File .\windows-prep.ps1
 Set-ExecutionPolicy RemoteSigned
 ```
 
+<img width="467" alt="image" src="https://github.com/zacharylongo/Tech-Journals/assets/71234688/f881d0d7-6381-4109-a1dd-9671bc48d3a7">
+
+
 * You can now run the script. After it has ran, restart the machine.
+
