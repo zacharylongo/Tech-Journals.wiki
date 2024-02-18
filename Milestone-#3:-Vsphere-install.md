@@ -1,5 +1,7 @@
 # Milestone #3: Vsphere Install
 
+[Video](https://drive.google.com/file/d/1S8ysH0JzUl9l83mdyQrunCS-H3hKVPQp/view)
+
 
 
 ### 💡Milestone 1 and 2 should be completed, we are going to augment our architecture further by deploying vCenter and adding our esxi host to it.
