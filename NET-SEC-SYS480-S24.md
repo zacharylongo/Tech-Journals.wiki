@@ -10,3 +10,5 @@
 * [[Milestone #2: AD Setup]]
 
 * [[Milestone #3: Vsphere install]]
+
+* [[Milestone #4: VCenter AD Integration, PowerCLI and Linked Clones]]
