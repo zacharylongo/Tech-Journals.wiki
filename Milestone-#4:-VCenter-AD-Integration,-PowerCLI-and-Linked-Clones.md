@@ -24,4 +24,7 @@ I would then reboot the node to apply changes (Can be found under Administration
 
 <img width="467" alt="image" src="https://github.com/zacharylongo/Tech-Journals/assets/71234688/6ac8a3c0-2a30-4fdf-8dde-2d352796a831">
 
+<img width="463" alt="image" src="https://github.com/zacharylongo/Tech-Journals/assets/71234688/67e611e7-2177-42a9-bc11-cd27e552bad9">
+
+
 
