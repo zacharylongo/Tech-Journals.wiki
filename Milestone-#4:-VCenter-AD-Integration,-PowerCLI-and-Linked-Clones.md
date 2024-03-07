@@ -26,5 +26,119 @@ I would then reboot the node to apply changes (Can be found under Administration
 
 <img width="463" alt="image" src="https://github.com/zacharylongo/Tech-Journals/assets/71234688/67e611e7-2177-42a9-bc11-cd27e552bad9">
 
+After the node successfully rebooted, I used the following commands to create my OU and the required user:
 
+```
+New-ADOrganizationalUnit -Name "480" -Path "DC=zach,DC=local"
+New-ADOrganizationalUnit -Name "Accounts" -Path "OU=480,DC=zach,DC=local"
+New-ADOrganizationalUnit -Name "Services" -Path "OU=Accounts,OU=480,DC=zach,DC=local"
+$password = Read-Host "Enter a password for the user" -AsSecureString
+New-ADUser -Name vcenterldap -GivenName vcenterldap -AccountPassword $password -description "ldap binding for vcenter active directory sso" -DisplayName vcenterldap -Passwordneverexpires $true -Enabled $true -path "OU=Services,OU=Accounts,OU=480,DC=zacn,DC=local"
+
+```
+
+<img width="461" alt="image" src="https://github.com/zacharylongo/Tech-Journals/assets/71234688/339ab5c9-2c08-4199-b2f6-a0d877d90b91">
+
+
+Initiated a reboot (like you should after all major changes... I won't say this again)
+
+Used the following command through my ubuntu box in order to get the SSL certificate:
+
+openssl s_client -connect dc1:636 -showcerts
+
+
+<img width="455" alt="image" src="https://github.com/zacharylongo/Tech-Journals/assets/71234688/964eddb7-8c3d-4ca9-87f2-045be5a3df5f">
+
+* I had a slew of issues revolving around copying the cert. When copying it, use Shift + Insert and drop it in a document with a .crt extension. To this point, make sure that once this file is on your windows box; that is is in "PEM Format" in file explorer. Even though a checksum said that my .crt files were identical, one had the PEM description and worked while the other did not.
+
+Certs on Xubuntu Box:
+
+<img width="455" alt="image" src="https://github.com/zacharylongo/Tech-Journals/assets/71234688/06d3ad96-7d59-42e4-ae66-0f51016cd739">
+
+
+After moving the cert over, I moved zach-adm to the OU visible by Vsphere and created a new group for my domain admin account. I chose to do this step using the GUI, however this could easily be done using the commands I utilized earlier.
+
+Once this is complete, go to Administration --> Single Sign On --> Configuration --> Identity Sources --> Click "Add" 
+
+Forgot to take a screenshot, but your info should be similar to the following:
+
+* Identity Source Type: Active Directory over LDAP
+
+* Identity source name "zach-ad"
+
+* Lease distinguished name for users: OU=Accounts,OU=480,DC=zach,DC=local
+
+* Lease distinguished name for groups: OU=Accounts,OU=480,DC=zach,DC=local
+
+* Primary server URL ldaps://dc1.zach.local 
+
+* MAKE SURE TO ADD CERTIFICATE AT THE BOTTOM (the one from before)
+
+Should look like this when done:
+
+<img width="430" alt="image" src="https://github.com/zacharylongo/Tech-Journals/assets/71234688/3be40233-7e53-4ddd-95c6-e06b16214afb">
+
+After this, go to Users and Groups within the SSO menu ---> Groups 
+
+* Under the administrators group, select "Add Members"
+
+* Use "vcenter-admins" (Create if you did not earlier <3)
+
+After reboot, I was good to go:
+
+<img width="241" alt="image" src="https://github.com/zacharylongo/Tech-Journals/assets/71234688/071427a5-c7df-4869-8c9a-e141e7fed2e2">
+
+# Powershell, PowerCLI, cloning:
+
+Used the provided code to install ansible on our Xubuntu box
+
+```
+
+sudo apt update
+sudo apt install sshpass python3-paramiko git -y
+sudo apt-add-repository ppa:ansible/ansible
+sudo apt update
+sudo apt install ansible -y
+
+```
+Installed powershell using Gmcyber's method
+
+```
+sudo snap install powershell --classic
+
+```
+Additionally installed all the dependencies for Powercli (Once again provided by Gmcyber)
+
+```
+
+Install-Module VMware.PowerCLI -Scope CurrentUser
+Get-Module VMware.PowerCLI -ListAvailable
+Set-PowerCLIConfiguration -InvalidCertificateAction Ignore
+Set-PowerCLIConfiguration -Scope User -ParticipateInCEIP $false
+
+```
+Up and running:
+
+<img width="467" alt="image" src="https://github.com/zacharylongo/Tech-Journals/assets/71234688/582edbb2-d8da-489d-a1af-04c5d8ffdd39">
+
+I'd then use the following commands to select a VM, it's most recent snapshot, its datastore, and prep for a linked clone.
+
+```
+
+$vm = Get-VM -Name AD-Zach
+$snapshot = Get-Snapshot -VM $vm -Name "Base -> Milestone #4"
+$vmhost=Get-VMHost -Name "192.168.7.37"
+$ds = Get-DataStore -Name “datastore1-super27”
+$linkedClone = “{0}.linked” -f $vm.name
+
+```
+I'd then use the following commands to create a new Linked Clone 
+
+```
+$linkedvm = New-VM -LinkedClone -Name $linkedClone -VM $vm -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $ds
+
+```
+
+
+<img width="591" alt="image" src="https://github.com/zacharylongo/Tech-Journals/assets/71234688/c66c83b5-1b6c-427a-9be3-5064039d2b8d">
 
