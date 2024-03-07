@@ -142,3 +142,32 @@ $linkedvm = New-VM -LinkedClone -Name $linkedClone -VM $vm -ReferenceSnapshot $s
 
 <img width="591" alt="image" src="https://github.com/zacharylongo/Tech-Journals/assets/71234688/c66c83b5-1b6c-427a-9be3-5064039d2b8d">
 
+I'd then make it a real VM:
+
+```
+$newvm = New-VM -Name “insert_name_here” -VM $linkedvm -VMHost $vmhost -Datastore $ds
+
+```
+
+I'd make a new snapshot named "Base"
+
+```
+
+$newvm | New-Snapshot -Name “Base”
+
+```
+I'd then send the linked clone to the dark depths of the ether:
+
+
+<img width="467" alt="image" src="https://github.com/zacharylongo/Tech-Journals/assets/71234688/c07a2a7d-4c18-4720-b104-d6f48be924fc">
+
+I would then repeat these steps for my firewall, AD, and Xubuntu:
+
+<img width="153" alt="image" src="https://github.com/zacharylongo/Tech-Journals/assets/71234688/8bde092c-0ce7-43ed-bb64-4ed48c253ccc">
+
+A note about cloning: Xubuntu Clone had duplicate IP to original xubuntu-wan box which caused chrome remote desktop to break. (Switched between the boxes on each connect and subsequently crashed)
+
+
+<img width="469" alt="image" src="https://github.com/zacharylongo/Tech-Journals/assets/71234688/6ca2fd6d-c545-4a3a-a0c7-b3c6bb7b230b">
+
+
