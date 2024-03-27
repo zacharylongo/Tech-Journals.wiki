@@ -170,4 +170,13 @@ A note about cloning: Xubuntu Clone had duplicate IP to original xubuntu-wan box
 
 <img width="469" alt="image" src="https://github.com/zacharylongo/Tech-Journals/assets/71234688/6ca2fd6d-c545-4a3a-a0c7-b3c6bb7b230b">
 
+# Licensing 
+
+* About half-way through completing my Ubuntu Server base machine, my licenses went bad:
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/58b83606-4d62-4b62-b836-402d4fe3c345)
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/e357fe77-6581-4b92-9134-d959a58dbc8f)
+
+
 
