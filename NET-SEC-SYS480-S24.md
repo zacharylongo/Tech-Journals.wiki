@@ -12,3 +12,7 @@
 * [[Milestone #3: Vsphere install]]
 
 * [[Milestone #4: VCenter AD Integration, PowerCLI and Linked Clones]]
+
+* [[Milestone #5: 480-Utils.psm1]]
+
+* [[Milestone #6: Blue Networking and Vyos]]
