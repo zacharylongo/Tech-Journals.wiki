@@ -83,4 +83,5 @@ Here it is in case the issue replicates itself:
 set protocols static route 10.0.5.0/24 next-hop 10.0.17.200
 
 ```
+* I would then configure DHCP on my Blue Firewall using [fw-blue_vars.yml](https://github.com/zacharylongo/Tech-Journals/blob/main/480-DevOps/ansible/inventories/fw-blue1-vars.yaml)  and [vyos-blue.yml](https://github.com/zacharylongo/Tech-Journals/blob/main/480-DevOps/ansible/inventories/vyos-blue.yml)
 
