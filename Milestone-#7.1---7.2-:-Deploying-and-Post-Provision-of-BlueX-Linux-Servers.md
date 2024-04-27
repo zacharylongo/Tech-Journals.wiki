@@ -85,3 +85,7 @@ set protocols static route 10.0.5.0/24 next-hop 10.0.17.200
 ```
 * I would then configure DHCP on my Blue Firewall using [fw-blue_vars.yml](https://github.com/zacharylongo/Tech-Journals/blob/main/480-DevOps/ansible/inventories/fw-blue1-vars.yaml)  and [vyos-blue.yml](https://github.com/zacharylongo/Tech-Journals/blob/main/480-DevOps/ansible/inventories/vyos-blue.yml)
 
+This is the expected output of `show service` after running the playbook:
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/8be4c8e2-8a0c-42d9-ad8e-362db87266cf)
+
+
