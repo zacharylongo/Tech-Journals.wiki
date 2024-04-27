@@ -18,3 +18,5 @@ For this part of the milestone I once again had issues with ansible. However I d
 
 [linux.yml](https://github.com/zacharylongo/Tech-Journals/blob/main/480-DevOps/ansible/inventories/linux.yml)
 
+[ubuntu-playbook.yml](https://github.com/zacharylongo/Tech-Journals/blob/main/480-DevOps/ansible/inventories/ubuntu-playbook.ym)
+
