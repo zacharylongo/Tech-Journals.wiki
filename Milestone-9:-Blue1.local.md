@@ -100,7 +100,13 @@ Restart-Computer -Force
 
 ```
 
+## Ansible Code
 
+* Despite not having a working Ansible Install, I made the following playbooks for utilization in an environment that does have working Ansible.
+
+[Windows playbook](https://github.com/zacharylongo/Tech-Journals/blob/main/480-DevOps/ansible/inventories/windows-playbook.yml)
+
+[Windows Inventory ](https://github.com/zacharylongo/Tech-Journals/blob/main/480-DevOps/ansible/inventories/windows.yml)
 
 
 
