@@ -51,6 +51,15 @@ function Set480WinIPConfig()
 
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/d88ee923-da36-4ea8-b4ff-f2d66ac68fee)
 
+### Host settings:
+
+I would then run my IP function to set the appropriate host settings:
+
+* IP: 10.0.5.5
+* Subnet Mask: 255.255.255.0
+* Default gateway 10.0.5.2
+* DNS Server 127.0.0.1
+
 
 
 
