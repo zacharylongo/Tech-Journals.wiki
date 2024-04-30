@@ -65,10 +65,19 @@ As the snapshot I was using had the previous domain configured, I used the follo
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/52b416c2-4851-481f-b57a-af961f31f4c6)
 
 * Now the box can't ping the old domain...
+
 ![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/eb694245-37ee-4afd-b5f6-809b3d9fbd84)
 
+* I then used the following powershell script to accomplish the tasks said earlier: (Demote & Remove AD services)
 
+```
+# Demote the Cloned Domain Controller
+Uninstall-ADDSDomainController -DemoteOperationMasterRole -RemoveApplicationPartitions -Force
 
+# Cleanup AD Configuration
+Remove-WindowsFeature AD-Domain-Services
+
+```
 
 
 
