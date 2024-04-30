@@ -1,0 +1,132 @@
+# Milestone 9: Blue1.local
+
+## Primary Goal:
+
+* The Primary goal of this milestone is to use 480-utils to create a new linked clone of our Windows Sever 2k19 box to act as the domain controller for the Blue1.local network
+
+* The next goal is to create an ansible playbook to set up dc-blue1 by settings passswords, hostname, creating a new forest/domain and creating OU structure.
+
+### Foreword:
+
+* At the current moment, I am still dealing with issues regarding the configuration of Ansible. With this in mind, most of this work was completed manually as opposed to using Ansible as I cannot get it to function. The provided playbooks and modules should function as intended.
+
+## 9.1: Server Core Linked Clone
+
+* To start off, I created the new function for my 480.utils using Invoke-VMScript
+
+```
+function Set480WinIPConfig()
+{
+    # Prompt the user to choose a VM to configure
+    $vmName = Read-Host "Enter the name of the virtual machine you want to configure for static IP"
+
+    # Prompt the user for authentication credentials
+    $username = Read-Host "Enter your username for the VM"
+    $password = Read-Host "Enter your password for the VM" -AsSecureString
+
+    # Prompt the user to specify the network adapter, IP address, subnet mask, gateway, and DNS server
+    $adapterName = Read-Host "Enter the name of the network adapter"
+    $ipAddress = Read-Host "Enter the desired IP address"
+    $subnetMask = Read-Host "Enter the subnet mask"
+    $gateway = Read-Host "Enter the gateway address"
+    $dnsServer = Read-Host "Enter the DNS server address"
+
+    # Construct a script block containing the commands to set the IP configuration
+    $scriptBlock = @"
+    netsh interface ip set address name='$adapterName' static $ipAddress $subnetMask $gateway
+    netsh interface ip add dns name='$adapterName' addr=$dnsServer index=1
+"@
+
+    # Execute the script block on the specified VM using Invoke-VMScript
+    Invoke-VMScript -VM $vmName -GuestCredential (New-Object -TypeName System.Management.Automation.PSCredential -ArgumentList $username, $password) -ScriptText $scriptBlock
+}
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
