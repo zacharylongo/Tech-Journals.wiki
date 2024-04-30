@@ -60,6 +60,13 @@ I would then run my IP function to set the appropriate host settings:
 * Default gateway 10.0.5.2
 * DNS Server 127.0.0.1
 
+As the snapshot I was using had the previous domain configured, I used the following powershell to demote, remove the feature, reinstall it, and then create the new forest (blue1.local) and the OU structure. Before running the script, I made sure to empty out the DNS registry by going to the DNS management console, going to the original DNS zone and deleting all entries.
+
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/52b416c2-4851-481f-b57a-af961f31f4c6)
+
+* Now the box can't ping the old domain...
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/eb694245-37ee-4afd-b5f6-809b3d9fbd84)
+
 
 
 
