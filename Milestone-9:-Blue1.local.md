@@ -78,6 +78,27 @@ Uninstall-ADDSDomainController -DemoteOperationMasterRole -RemoveApplicationPart
 Remove-WindowsFeature AD-Domain-Services
 
 ```
+* To finish the goals described in the lab (IE: Create a new forest / OU structure) I then used the following powershell script:
+
+```
+# Set hostname
+$NewHostname = "BLUEDC1"
+Rename-Computer -NewName $NewHostname -Force
+
+# Create new forest/domain
+$DomainName = "BLUE.local"
+$SafeModeAdministratorPassword = ConvertTo-SecureString -String "N@ssw0rd" -AsPlainText -Force
+Install-ADDSForest -DomainName $DomainName -SafeModeAdministratorPassword $SafeModeAdministratorPassword -Force:$true -Confirm:$false
+
+# Create OU structure
+$OUPath = "OU=Departments,DC=BLUE,DC=local"
+New-ADOrganizationalUnit -Name "blueusers" -Path $OUPath
+
+
+# Reboot the system
+Restart-Computer -Force
+
+```
 
 
 
