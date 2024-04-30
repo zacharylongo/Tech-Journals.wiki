@@ -41,10 +41,15 @@ function Set480WinIPConfig()
     Invoke-VMScript -VM $vmName -GuestCredential (New-Object -TypeName System.Management.Automation.PSCredential -ArgumentList $username, $password) -ScriptText $scriptBlock
 }
 ```
+* My next step would be to create a linked clone using the clone function in my 480Utils. Before this, I would make sure to shutdown my AD-Zach box and take a new snapshot titled "before linked clone"
 
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/3f52f96f-9f27-4247-a296-38d4b5846263)
 
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/6fde709b-8492-441e-890f-7b457a161b4a)
 
+* We can verify it's applied in the "Edit Settings" tab in Vsphere:
 
+![image](https://github.com/zacharylongo/Tech-Journals/assets/71234688/d88ee923-da36-4ea8-b4ff-f2d66ac68fee)
 
 
 
