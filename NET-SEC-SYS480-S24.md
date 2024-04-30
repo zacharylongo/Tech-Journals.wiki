@@ -20,3 +20,5 @@
 * [[Milestone #7.1 / 7.2 : Deploying and Post Provision of BlueX Linux Servers]]
 
 * [[Milestone #7.3 / 7.4 : Deployment Continued...]]
+
+* [[Milestone 9: Blue1.local]]
